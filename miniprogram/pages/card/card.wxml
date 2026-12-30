@@ -1,19 +1,17 @@
 <view class="container card-page">
-  <!-- 样式切换 -->
   <view class="theme-bar">
     <view
       class="theme-pill {{theme === 'paper' ? 'theme-active' : ''}}"
       data-theme="paper"
       bindtap="onSwitchTheme"
-    >📜 宣纸金边</view>
+    >素雅宣纸</view>
     <view
       class="theme-pill {{theme === 'red' ? 'theme-active' : ''}}"
       data-theme="red"
       bindtap="onSwitchTheme"
-    >🧧 红金春联</view>
+    >暗夜墨韵</view>
   </view>
 
-  <!-- 预览区：生成后展示可长按转发的图片 -->
   <view class="preview-wrap">
     <image
       wx:if="{{imgUrl}}"
@@ -23,7 +21,7 @@
       show-menu-by-longpress="true"
       bindtap="onPreview"
     />
-    <view class="preview-loading" wx:else>正在挥毫生成卡片…</view>
+    <view class="preview-loading" wx:else>正在生成卡片…</view>
   </view>
 
   <view class="tip">长按图片可直接发给微信好友或保存</view>
@@ -37,6 +35,5 @@
     </button>
   </view>
 
-  <!-- 离屏高清 Canvas 2D -->
   <canvas type="2d" id="cardCanvas" class="offscreen-canvas" />
 </view>

@@ -1,9 +1,9 @@
-.answer-page { padding-top: 20rpx; }
+.answer-page { padding-top: 16rpx; }
 
 .ask-box {
-  background: var(--red);
-  border: 3rpx solid var(--gold);
-  border-radius: 14rpx;
+  background: var(--surface-soft);
+  border-left: 6rpx solid var(--accent);
+  border-radius: 12rpx;
   padding: 22rpx 26rpx;
   margin-bottom: 24rpx;
 }
@@ -11,29 +11,28 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  margin-bottom: 10rpx;
+  margin-bottom: 8rpx;
 }
 .ask-tag {
   font-size: 24rpx;
-  color: var(--gold);
+  color: var(--ink-soft);
   font-weight: 600;
 }
 .ask-tip {
   font-size: 22rpx;
-  color: var(--gold-soft);
+  color: var(--ink-faint);
 }
 .ask-quote {
-  font-size: 38rpx;
-  color: #FFFDF8;
-  line-height: 1.4;
+  font-size: 36rpx;
+  color: var(--ink);
+  line-height: 1.45;
 }
 
-/* 风格选择 2x3 */
 .style-grid {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
-  margin-bottom: 20rpx;
+  margin-bottom: 18rpx;
 }
 .style-pill {
   width: 31.5%;
@@ -41,20 +40,19 @@
   text-align: center;
   padding: 14rpx 6rpx;
   margin-bottom: 14rpx;
-  border-radius: 36rpx;
-  border: 2rpx solid rgba(233, 185, 73, 0.55);
-  color: var(--gold-soft);
+  border-radius: 14rpx;
+  border: 2rpx solid var(--line);
+  color: var(--ink-soft);
   font-size: 25rpx;
-  background: rgba(0, 0, 0, 0.12);
+  background: var(--surface);
 }
 .style-active {
-  background: var(--gold);
-  border-color: var(--gold);
-  color: var(--red-deep);
-  font-weight: 700;
+  background: var(--ink);
+  border-color: var(--ink);
+  color: #FFFFFF;
+  font-weight: 600;
 }
 
-/* 主回答卡片 */
 .card {
   min-height: 360rpx;
   display: flex;
@@ -67,7 +65,7 @@
   align-items: center;
   justify-content: space-between;
   padding-bottom: 20rpx;
-  border-bottom: 2rpx dashed rgba(158, 27, 27, 0.2);
+  border-bottom: 2rpx solid var(--line);
 }
 .meta-left {
   display: flex;
@@ -75,43 +73,40 @@
   gap: 14rpx;
 }
 .meta-style {
-  background: rgba(158, 27, 27, 0.1);
-  color: var(--red-deep);
+  background: var(--surface-soft);
+  color: var(--ink);
   font-size: 24rpx;
   font-weight: 600;
   padding: 6rpx 16rpx;
-  border-radius: 24rpx;
+  border-radius: 10rpx;
 }
 .meta-hot {
   font-size: 24rpx;
   color: var(--ink-soft);
 }
 .hot-3 {
-  color: var(--red);
+  color: var(--accent);
   font-weight: 700;
 }
 .meta-idx {
   font-size: 24rpx;
-  color: var(--ink-soft);
+  color: var(--ink-faint);
 }
 
-.card-body {
-  padding: 38rpx 4rpx 14rpx;
-}
+.card-body { padding: 38rpx 4rpx 14rpx; }
 .answer-text {
-  font-size: 40rpx;
+  font-size: 38rpx;
   font-weight: 600;
   color: var(--ink);
   line-height: 1.65;
-  letter-spacing: 1rpx;
 }
 .answer-id {
   margin-top: 26rpx;
   text-align: right;
   font-size: 22rpx;
+  color: var(--ink-faint);
 }
 
-/* 未解锁态 */
 .locked-box {
   padding: 36rpx 16rpx 20rpx;
   display: flex;
@@ -120,70 +115,46 @@
   text-align: center;
 }
 .seal {
-  background: var(--red);
-  color: var(--gold);
-  border: 3rpx solid var(--gold);
-  padding: 12rpx 36rpx;
-  font-size: 34rpx;
-  letter-spacing: 4rpx;
-  border-radius: 8rpx;
-  margin-bottom: 24rpx;
-}
-.locked-desc {
+  background: var(--accent-soft);
+  color: var(--accent);
+  border: 2rpx solid rgba(184, 59, 50, 0.3);
+  padding: 10rpx 32rpx;
   font-size: 30rpx;
-  font-weight: 600;
-  color: var(--ink);
+  letter-spacing: 3rpx;
+  border-radius: 10rpx;
+  margin-bottom: 22rpx;
 }
-.locked-sub {
-  font-size: 24rpx;
-  margin-top: 10rpx;
-}
-.unlock-btn {
-  margin-top: 32rpx;
-  width: 100%;
-}
+.locked-desc { font-size: 29rpx; font-weight: 600; color: var(--ink); }
+.locked-sub { font-size: 24rpx; margin-top: 10rpx; }
+.unlock-btn { margin-top: 30rpx; width: 100%; }
 
-/* 操作按钮组 */
 .actions {
   display: flex;
-  gap: 18rpx;
-  margin-top: 24rpx;
+  gap: 16rpx;
+  margin-top: 22rpx;
 }
-.act-btn {
-  flex: 1;
-  font-size: 28rpx;
-  padding: 0 12rpx;
-}
+.act-btn { flex: 1; font-size: 28rpx; padding: 0 12rpx; }
 
-/* 本类全部列表 */
-.list-section {
-  margin-top: 44rpx;
-}
+.list-section { margin-top: 44rpx; }
 .list-head {
   display: flex;
   align-items: center;
   justify-content: space-between;
   margin-bottom: 18rpx;
 }
-.list-title {
-  color: var(--gold);
-  font-size: 32rpx;
-}
-.list-hint {
-  color: var(--gold-soft);
-  font-size: 24rpx;
-}
+.list-title { color: var(--ink); font-size: 30rpx; }
+.list-hint { color: var(--ink-soft); font-size: 24rpx; }
 
 .list-item {
-  background: rgba(255, 246, 230, 0.92);
-  border-radius: 10rpx;
+  background: var(--surface);
+  border-radius: 14rpx;
   padding: 20rpx 24rpx;
-  margin-bottom: 16rpx;
-  border: 3rpx solid transparent;
+  margin-bottom: 14rpx;
+  border: 2rpx solid var(--line);
 }
 .list-item-active {
-  background: var(--paper);
-  border-color: var(--gold);
+  border-color: var(--ink);
+  background: var(--surface);
 }
 .item-top {
   display: flex;
@@ -191,19 +162,7 @@
   justify-content: space-between;
   margin-bottom: 8rpx;
 }
-.item-style {
-  font-size: 22rpx;
-  color: var(--red-deep);
-  font-weight: 600;
-}
-.item-hot {
-  font-size: 22rpx;
-}
-.item-text {
-  font-size: 28rpx;
-  color: var(--ink);
-  line-height: 1.5;
-}
-.item-locked {
-  color: var(--ink-soft);
-}
+.item-style { font-size: 22rpx; color: var(--ink-soft); font-weight: 600; }
+.item-hot { font-size: 22rpx; }
+.item-text { font-size: 28rpx; color: var(--ink); line-height: 1.5; }
+.item-locked { color: var(--ink-faint); }

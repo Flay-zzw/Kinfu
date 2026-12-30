@@ -66,31 +66,37 @@ Kinfu/
 │   └── raw/
 │       ├── categories.jsonl   ← 18 个问题分类，含亲戚原话
 │       └── answers_01~09.jsonl← 180 条回答，每条：分类 / 风格 / 辣度 / 正文
-└── miniprogram/               ← 小程序源码根目录
-    ├── app.js / app.json / app.wxss / sitemap.json
-    ├── data/answers.js        ← build_data.py 自动生成的小程序数据模块
-    ├── libs/
-    │   ├── relationship.min.js      ← 开源亲戚称呼库 v1.2.9 (MIT)
-    │   ├── relationship-mode.min.js ← 北方/广东地区称呼扩展
-    │   └── relationship.LICENSE.txt
-    ├── utils/
-    │   ├── data.js            ← 回答库检索封装
-    │   ├── relation.js        ← 称呼计算与地区差异对比封装
-    │   ├── quiz.js            ← 防御等级测试抽题与称号评定
-    │   ├── card.js            ← Canvas 2D 分享卡片绘制（话术/称呼/战绩）
-    │   └── store.js           ← 本地解锁状态与历史战绩
-    └── pages/
-        ├── index/             ← 首页（春联+斗方视觉、三大功能入口）
-        ├── defense/           ← 亲戚问题防御：18 类网格与关键词搜索
-        ├── answer/            ← 回答锦囊：风格切换、换一句、复制、三辣解锁
-        ├── relation/          ← 亲戚称呼计算器：拼关系算称呼 + 输入称呼反查
-        ├── quiz/              ← 防御等级测试：10 题连环拷问与称号分布
-        └── card/              ← 分享卡片：双主题切换、长按转发与存相册
+├── miniprogram/               ← 小程序源码根目录
+│   ├── app.js / app.json / app.wxss / sitemap.json
+│   ├── data/answers.js        ← build_data.py 自动生成的小程序数据模块
+│   ├── libs/
+│   │   ├── relationship.min.js      ← 开源亲戚称呼库 v1.2.9 (MIT)
+│   │   ├── relationship-mode.min.js ← 北方/广东地区称呼扩展
+│   │   └── relationship.LICENSE.txt
+│   ├── utils/
+│   │   ├── data.js            ← 回答库检索封装
+│   │   ├── relation.js        ← 称呼计算与地区差异对比封装
+│   │   ├── quiz.js            ← 防御等级测试抽题与称号评定
+│   │   ├── card.js            ← Canvas 2D 分享卡片绘制（话术/称呼/战绩）
+│   │   └── store.js           ← 本地解锁状态与历史战绩
+│   └── pages/
+│       ├── index/             ← 首页（春联+斗方视觉、三大功能入口）
+│       ├── defense/           ← 亲戚问题防御：18 类网格与关键词搜索
+│       ├── answer/            ← 回答锦囊：风格切换、换一句、复制、三辣解锁
+│       ├── relation/          ← 亲戚称呼计算器：拼关系算称呼 + 输入称呼反查
+│       ├── quiz/              ← 防御等级测试：10 题连环拷问与称号分布
+│       └── card/              ← 分享卡片：双主题切换、长按转发与存相册
+└── web/                       ← 同步 Web 预览版（零拷贝直连 miniprogram/ 核心模块与数据）
+    ├── index.html             ← 双击即可在浏览器试玩，无需启动服务
+    ├── style.css
+    └── app.js
 ```
 
 **运行与预览**：
-1. 首次使用时，将 `project.config.example.json` 复制为 `project.config.json`，并在本地文件的顶层添加 `appid` 字段，填入自己的小程序测试号 AppID。
-2. 在**微信开发者工具**中导入仓库根目录。点击「编译」在模拟器预览，或点「预览」扫码体验。
+- **浏览器直接试玩（最快，免安装工具）**：直接双击打开 `web/index.html` 即可体验全部功能，改完回答库并运行 `build_data.py` 后刷新浏览器即同步生效。
+- **微信开发者工具真机预览**：
+  1. 首次使用时，将 `project.config.example.json` 复制为 `project.config.json`，并在本地文件的顶层添加 `appid` 字段，填入自己的小程序测试号 AppID。
+  2. 在**微信开发者工具**中导入仓库根目录。点击「编译」在模拟器预览，或点「预览」扫码体验。
 
 **修改回答库**：直接编辑 `data/raw/*.jsonl`（一行一条），然后运行：
 ```

@@ -1,57 +1,58 @@
 const data = require('../../utils/data.js')
-const store = require('../../utils/store.js')
 
 Page({
   data: {
-    all: [],
-    list: [],
-    keyword: '',
-    unlocked: false
+    query: '',
+    cat: null,
+    replies: []
   },
 
-  onLoad() {
-    const all = data.categories()
-    this.setData({ all, list: all })
-  },
-
-  onShow() {
-    this.setData({ unlocked: store.isUnlocked() })
-  },
-
-  onSearch(e) {
-    const keyword = (e.detail.value || '').trim()
-    if (!keyword) {
-      this.setData({ keyword: '', list: this.data.all })
+  onInput(e) {
+    const query = e.detail.value || ''
+    const trimmed = query.trim()
+    if (!trimmed) {
+      this.setData({ query: '', cat: null, replies: [] })
       return
     }
-    const list = this.data.all.filter(c =>
-      c.name.includes(keyword) || c.ask.some(q => q.includes(keyword))
-    )
-    this.setData({ keyword, list })
+    const res = data.matchQuestion(trimmed)
+    const replies = data.STYLE_KEYS.map(k => {
+      const list = data.answersOf(res.cat.id, k)
+      const picked = list[0]
+      return {
+        id: picked.id,
+        style: k,
+        styleName: data.STYLES[k].name,
+        text: picked.text
+      }
+    })
+    this.setData({ query, cat: res.cat, replies })
   },
 
-  onClearSearch() {
-    this.setData({ keyword: '', list: this.data.all })
+  onClear() {
+    this.setData({ query: '', cat: null, replies: [] })
   },
 
-  onSelect(e) {
-    const id = e.currentTarget.dataset.id
-    wx.navigateTo({ url: `/pages/answer/answer?cat=${id}` })
-  },
-
-  onRandom() {
-    const c = data.pick(this.data.all)
-    wx.navigateTo({ url: `/pages/answer/answer?cat=${c.id}` })
+  onMakeCard(e) {
+    const item = this.data.replies[Number(e.currentTarget.dataset.index)]
+    if (!item) return
+    const app = getApp()
+    app.globalData.cardPayload = {
+      kind: 'answer',
+      categoryName: this.data.cat ? this.data.cat.name : '回复',
+      question: this.data.query.trim(),
+      answer: item.text,
+      styleLabel: item.styleName,
+      hotIcon: '',
+      hotName: '',
+      answerId: item.id
+    }
+    wx.navigateTo({ url: '/pages/card/card' })
   },
 
   onShareAppMessage() {
     return {
-      title: '18 类过年亲戚高频拷问，180 句回法直接抄作业',
+      title: '春节生存指南：亲戚问啥都能接住',
       path: '/pages/defense/defense'
     }
-  },
-
-  onShareTimeline() {
-    return { title: '亲戚问题防御手册：18 类问题 180 句回法' }
   }
 })

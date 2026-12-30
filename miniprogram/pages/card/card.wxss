@@ -1,5 +1,5 @@
 .card-page {
-  padding-top: 20rpx;
+  padding-top: 16rpx;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -7,59 +7,51 @@
 
 .theme-bar {
   display: flex;
-  gap: 20rpx;
-  margin-bottom: 26rpx;
+  gap: 16rpx;
+  margin-bottom: 24rpx;
 }
 .theme-pill {
-  padding: 12rpx 32rpx;
-  border-radius: 36rpx;
+  padding: 12rpx 34rpx;
+  border-radius: 14rpx;
   font-size: 26rpx;
-  color: var(--gold-soft);
-  border: 2rpx solid rgba(233, 185, 73, 0.55);
-  background: rgba(0, 0, 0, 0.16);
+  color: var(--ink-soft);
+  border: 2rpx solid var(--line);
+  background: var(--surface);
 }
 .theme-active {
-  background: var(--gold);
-  border-color: var(--gold);
-  color: var(--red-deep);
-  font-weight: 700;
+  background: var(--ink);
+  border-color: var(--ink);
+  color: #FFFFFF;
+  font-weight: 600;
 }
 
 .preview-wrap {
   width: 600rpx;
   min-height: 840rpx;
-  border-radius: 16rpx;
+  border-radius: 18rpx;
   overflow: hidden;
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 16rpx 40rpx rgba(0, 0, 0, 0.35);
+  border: 2rpx solid var(--line);
+  box-shadow: 0 12rpx 32rpx rgba(0, 0, 0, 0.08);
 }
-.preview-img {
-  width: 600rpx;
-  display: block;
-}
-.preview-loading {
-  color: var(--gold-soft);
-  font-size: 28rpx;
-}
+.preview-img { width: 600rpx; display: block; }
+.preview-loading { color: var(--ink-soft); font-size: 28rpx; }
 
 .tip {
   margin-top: 20rpx;
   font-size: 23rpx;
-  color: var(--gold-soft);
-  opacity: 0.85;
+  color: var(--ink-faint);
 }
 
 .card-actions {
   width: 600rpx;
   display: flex;
-  gap: 20rpx;
-  margin-top: 26rpx;
+  gap: 18rpx;
+  margin-top: 24rpx;
 }
-.act-btn {
-  flex: 1;
-}
+.act-btn { flex: 1; }
 
 .offscreen-canvas {
   position: fixed;

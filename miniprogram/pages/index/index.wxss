@@ -1,99 +1,89 @@
-.home { padding-top: 24rpx; }
+.home { padding-top: 32rpx; }
 
 .hero {
-  display: flex;
-  align-items: stretch;
-  justify-content: space-between;
-  margin-bottom: 48rpx;
+  padding: 16rpx 8rpx 44rpx;
 }
-
-/* 春联：竖排红纸金字 */
-.couplet {
-  width: 72rpx;
-  padding: 20rpx 0;
-  background: var(--red);
-  border: 3rpx solid var(--gold);
-  color: var(--gold);
-  font-size: 40rpx;
-  line-height: 1.35;
+.hero-top {
   display: flex;
-  flex-direction: column;
   align-items: center;
-  box-shadow: 0 8rpx 0 rgba(0, 0, 0, 0.18);
+  gap: 14rpx;
+  margin-bottom: 18rpx;
 }
-
-.hero-center {
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  padding: 0 16rpx;
-}
-
-/* 斗方：倒贴的"稳"字，取代传统的"福" */
-.doufang {
-  width: 150rpx;
-  height: 150rpx;
-  background: var(--red);
-  border: 4rpx solid var(--gold);
-  transform: rotate(45deg);
+.seal-mini {
+  width: 48rpx;
+  height: 48rpx;
+  border-radius: 10rpx;
+  background: var(--accent);
+  color: #FFFFFF;
+  font-size: 28rpx;
   display: flex;
   align-items: center;
   justify-content: center;
-  margin: 30rpx 0 52rpx;
 }
-.fu {
-  transform: rotate(135deg);
-  color: var(--gold);
-  font-size: 96rpx;
-  line-height: 1;
+.hero-tag {
+  font-size: 24rpx;
+  color: var(--ink-soft);
+  letter-spacing: 2rpx;
 }
-
 .title {
-  color: var(--gold);
-  font-size: 60rpx;
-  letter-spacing: 4rpx;
-  line-height: 1.2;
+  color: var(--ink);
+  font-size: 56rpx;
+  letter-spacing: 2rpx;
+  line-height: 1.25;
 }
 .sub {
   margin-top: 12rpx;
-  color: var(--gold-soft);
-  font-size: 26rpx;
+  color: var(--ink-soft);
+  font-size: 27rpx;
 }
 
 .entry {
   display: flex;
   align-items: center;
-  background: var(--paper);
-  border-radius: 12rpx;
-  padding: 28rpx;
-  margin-bottom: 24rpx;
+  background: var(--surface);
+  border: 2rpx solid var(--line);
+  border-radius: 16rpx;
+  padding: 30rpx 28rpx;
+  margin-bottom: 20rpx;
 }
 .entry-main {
-  border: 4rpx solid var(--gold);
-  padding: 40rpx 28rpx;
+  border-left: 6rpx solid var(--accent);
+  padding: 36rpx 28rpx;
+}
+.entry-hover {
+  background: var(--surface-soft);
 }
 .entry-icon {
-  font-size: 56rpx;
-  width: 88rpx;
+  font-size: 46rpx;
+  width: 76rpx;
   flex-shrink: 0;
 }
+.entry-body {
+  flex: 1;
+}
 .entry-title {
-  font-size: 36rpx;
-  color: var(--red-deep);
+  font-size: 34rpx;
+  font-weight: 600;
+  color: var(--ink);
   line-height: 1.3;
 }
-.entry-main .entry-title { font-size: 42rpx; }
+.entry-main .entry-title {
+  font-size: 36rpx;
+}
 .entry-desc {
   font-size: 25rpx;
   color: var(--ink-soft);
   margin-top: 6rpx;
 }
+.entry-arrow {
+  font-size: 36rpx;
+  color: var(--ink-faint);
+  padding-left: 12rpx;
+}
 
 .foot {
-  margin-top: 40rpx;
+  margin-top: 56rpx;
   text-align: center;
   font-size: 22rpx;
-  color: rgba(246, 220, 155, 0.6);
+  color: var(--ink-faint);
 }

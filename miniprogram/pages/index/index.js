@@ -2,8 +2,6 @@ const store = require('../../utils/store.js')
 
 Page({
   data: {
-    left: '问工资问对象'.split(''),
-    right: '答得体答得妙'.split(''),
     best: null
   },
 

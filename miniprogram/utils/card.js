@@ -4,42 +4,44 @@ const H = 840
 
 const THEMES = {
   paper: {
-    name: '宣纸金边',
-    outerBg: '#9E1B1B',
-    cardBg: '#FFF6E6',
-    border: '#E9B949',
-    borderInner: 'rgba(158, 27, 27, 0.22)',
-    bannerBg: '#C8322B',
-    bannerText: '#F6DC9B',
-    quoteBg: 'rgba(200, 50, 43, 0.08)',
-    quoteBorder: '#C8322B',
-    accent: '#9E1B1B',
-    ink: '#2B1A14',
-    muted: '#7A5A48',
-    tagBg: 'rgba(158, 27, 27, 0.1)',
-    barBg: 'rgba(158, 27, 27, 0.12)',
-    barFill: '#C8322B',
-    sealBg: '#C8322B',
-    sealText: '#FFF6E6'
+    name: '素雅宣纸',
+    outerBg: '#F1EDE5',
+    cardBg: '#FBF9F4',
+    border: '#DDD6CA',
+    borderInner: 'rgba(31, 29, 26, 0.08)',
+    bannerBg: '#EFECE4',
+    bannerText: '#6E6A63',
+    quoteBg: '#F3EFE7',
+    quoteBorder: '#B83B32',
+    accent: '#1F1D1A',
+    ink: '#1F1D1A',
+    muted: '#6E6A63',
+    tagBg: 'rgba(184, 59, 50, 0.09)',
+    barBg: '#ECE7DE',
+    barFill: '#B83B32',
+    sealBg: '#B83B32',
+    sealBorder: '#B83B32',
+    sealText: '#FBF9F4'
   },
   red: {
-    name: '红金春联',
-    outerBg: '#7C1111',
-    cardBg: '#B32420',
-    border: '#E9B949',
-    borderInner: 'rgba(233, 185, 73, 0.4)',
-    bannerBg: '#8D1515',
-    bannerText: '#E9B949',
-    quoteBg: 'rgba(0, 0, 0, 0.18)',
-    quoteBorder: '#E9B949',
-    accent: '#E9B949',
-    ink: '#FFF9EC',
-    muted: '#F6DC9B',
-    tagBg: 'rgba(233, 185, 73, 0.2)',
-    barBg: 'rgba(255, 246, 230, 0.18)',
-    barFill: '#E9B949',
-    sealBg: '#E9B949',
-    sealText: '#8D1515'
+    name: '暗夜墨韵',
+    outerBg: '#141413',
+    cardBg: '#1E1D1B',
+    border: '#34322E',
+    borderInner: 'rgba(255, 255, 255, 0.07)',
+    bannerBg: '#292724',
+    bannerText: '#B8B2A6',
+    quoteBg: '#272522',
+    quoteBorder: '#C9544B',
+    accent: '#F5F2EB',
+    ink: '#F5F2EB',
+    muted: '#A39E95',
+    tagBg: 'rgba(201, 84, 75, 0.18)',
+    barBg: '#2E2C28',
+    barFill: '#C9544B',
+    sealBg: '#C9544B',
+    sealBorder: '#C9544B',
+    sealText: '#FBF9F4'
   }
 }
 
@@ -91,32 +93,29 @@ function drawFrame(ctx, t, bannerTitle) {
   ctx.fillRect(0, 0, W, H)
 
   // 主卡面
-  roundRect(ctx, 28, 28, W - 56, H - 56, 16)
+  roundRect(ctx, 24, 24, W - 48, H - 48, 18)
   ctx.fillStyle = t.cardBg
   ctx.fill()
-  ctx.lineWidth = 4
+  ctx.lineWidth = 2
   ctx.strokeStyle = t.border
   ctx.stroke()
 
-  // 内描金细框
-  roundRect(ctx, 42, 42, W - 84, H - 84, 10)
-  ctx.lineWidth = 1.5
+  // 内细线边框
+  roundRect(ctx, 40, 40, W - 80, H - 80, 12)
+  ctx.lineWidth = 1
   ctx.strokeStyle = t.borderInner
   ctx.stroke()
 
-  // 顶部横批条
-  roundRect(ctx, 130, 62, W - 260, 48, 24)
+  // 顶部极简眉标
+  roundRect(ctx, 150, 64, W - 300, 42, 21)
   ctx.fillStyle = t.bannerBg
   ctx.fill()
-  ctx.lineWidth = 1.5
-  ctx.strokeStyle = t.border
-  ctx.stroke()
 
   ctx.fillStyle = t.bannerText
-  ctx.font = `bold 22px ${FONT_SANS}`
+  ctx.font = `600 20px ${FONT_SANS}`
   ctx.textAlign = 'center'
   ctx.textBaseline = 'middle'
-  ctx.fillText(bannerTitle, W / 2, 87)
+  ctx.fillText(bannerTitle, W / 2, 86)
 
   // 底部落款线
   ctx.strokeStyle = t.borderInner
@@ -139,23 +138,23 @@ function drawFrame(ctx, t, bannerTitle) {
 function drawSeal(ctx, t, text, cx, cy) {
   ctx.save()
   ctx.translate(cx, cy)
-  ctx.rotate(-0.14)
-  roundRect(ctx, -39, -39, 78, 78, 8)
+  ctx.rotate(-0.08)
+  roundRect(ctx, -34, -34, 68, 68, 8)
   ctx.fillStyle = t.sealBg
   ctx.fill()
-  ctx.lineWidth = 3
-  ctx.strokeStyle = t.border
+  ctx.lineWidth = 2
+  ctx.strokeStyle = t.sealBorder || t.border
   ctx.stroke()
 
   ctx.fillStyle = t.sealText
-  ctx.font = `900 26px ${FONT_SERIF}`
+  ctx.font = `700 24px ${FONT_SERIF}`
   ctx.textAlign = 'center'
   ctx.textBaseline = 'middle'
   if (text.length === 2) {
-    ctx.fillText(text[0], 0, -14)
-    ctx.fillText(text[1], 0, 16)
+    ctx.fillText(text[0], 0, -12)
+    ctx.fillText(text[1], 0, 14)
   } else {
-    ctx.font = `900 22px ${FONT_SERIF}`
+    ctx.font = `700 20px ${FONT_SERIF}`
     ctx.fillText(text, 0, 2)
   }
   ctx.restore()
@@ -187,9 +186,9 @@ function drawAnswerCard(ctx, t, p) {
     ctx.fillText(l, 96, 194 + i * 38)
   })
 
-  // 风格与辣度胶囊
+  // 风格标签
   const metaY = 140 + qBoxH + 34
-  const badgeText = `${p.styleLabel}   ${p.hotIcon} ${p.hotName}`
+  const badgeText = p.hotName ? `${p.styleLabel}   ${p.hotIcon} ${p.hotName}` : p.styleLabel
   ctx.font = `600 22px ${FONT_SANS}`
   const bw = Math.min(W - 144, ctx.measureText(badgeText).width + 44)
   roundRect(ctx, 72, metaY, bw, 44, 22)

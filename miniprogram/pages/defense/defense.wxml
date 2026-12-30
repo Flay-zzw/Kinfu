@@ -1,47 +1,25 @@
 <view class="container defense">
-  <view class="head">
-    <view class="head-title serif">亲戚刚问了什么？</view>
-    <view class="head-sub">挑一类，10 秒拿到体面或解气的回法</view>
-  </view>
-
-  <view class="search-bar">
+  <view class="ask-bar">
     <input
-      class="search-input"
-      placeholder="搜关键词：工资、催婚、买房、胖了..."
-      placeholder-class="search-placeholder"
-      value="{{keyword}}"
-      bindinput="onSearch"
-      confirm-type="search"
+      class="ask-input"
+      placeholder="输入亲戚问了什么"
+      placeholder-class="ask-placeholder"
+      value="{{query}}"
+      bindinput="onInput"
+      confirm-type="done"
     />
-    <view class="search-clear" wx:if="{{keyword}}" bindtap="onClearSearch">清空</view>
+    <view class="ask-clear" wx:if="{{query}}" bindtap="onClear">✕</view>
   </view>
 
-  <view class="status-row">
-    <view class="status-pill {{unlocked ? 'status-unlocked' : ''}}">
-      <text wx:if="{{unlocked}}">🌶️🌶️🌶️ 全套 18 条三辣狠话已解锁</text>
-      <text wx:else>含 5 种风格 · 18 条三辣狠话可分享解锁</text>
-    </view>
-    <view class="random-btn" bindtap="onRandom" hover-class="btn-hover">🎲 随便来一题</view>
-  </view>
-
-  <view class="grid" wx:if="{{list.length}}">
-    <view
-      class="cat-card"
-      wx:for="{{list}}"
-      wx:key="id"
-      data-id="{{item.id}}"
-      bindtap="onSelect"
-      hover-class="cat-hover"
-    >
-      <view class="cat-icon">{{item.icon}}</view>
-      <view class="cat-name serif">{{item.name}}</view>
-      <view class="cat-ask">{{item.ask[0]}}</view>
+  <view class="reply-list" wx:if="{{replies.length}}">
+    <view class="paper reply-item" wx:for="{{replies}}" wx:key="style">
+      <view class="reply-top">
+        <text class="reply-style">{{item.styleName}}</text>
+        <button class="save-btn" data-index="{{index}}" bindtap="onMakeCard" hover-class="btn-hover">存卡片</button>
+      </view>
+      <view class="reply-text">{{item.text}}</view>
     </view>
   </view>
 
-  <view class="empty paper" wx:else>
-    <view class="empty-title serif">没找到「{{keyword}}」</view>
-    <view class="empty-desc muted">换个词试试，或者直接清空看全部 18 类问题</view>
-    <button class="btn btn-red empty-btn" bindtap="onClearSearch" hover-class="btn-hover">查看全部问题</button>
-  </view>
+  <view class="empty-hint" wx:else>输入亲戚问的问题，直接给出不同风格的回复</view>
 </view>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>春节生存指南 · Web 同步预览</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <!-- 桌面端预览工具条（窄屏自动紧凑折叠） -->
+  <header class="preview-bar">
+    <div class="preview-brand">
+      <span class="preview-dot"></span>
+      <span>Web 同步预览 · 直接读取 <code>miniprogram/</code> 源码与题库</span>
+    </div>
+    <div class="preview-links">
+      <button class="plink" data-jump="index">首页</button>
+      <button class="plink" data-jump="defense">防御</button>
+      <button class="plink" data-jump="relation">称呼</button>
+      <button class="plink" data-jump="quiz">测试</button>
+      <button class="plink plink-reset" id="btnReset">重置状态</button>
+    </div>
+  </header>
+
+  <!-- 手机模拟视口 -->
+  <main class="stage">
+    <div class="phone">
+      <div class="mp-nav">
+        <button class="mp-back" id="navBack" aria-label="返回">‹</button>
+        <div class="mp-title" id="navTitle">春节生存指南</div>
+        <div class="mp-capsule" title="点击右侧圆点返回首页">
+          <span class="cap-dots">···</span>
+          <span class="cap-sep"></span>
+          <button class="cap-home" id="navHome" aria-label="回首页">◎</button>
+        </div>
+      </div>
+
+      <div class="mp-body" id="app"></div>
+      <div class="toast" id="toast"></div>
+    </div>
+  </main>
+
+  <!-- 极简 CommonJS 桥接：零拷贝直接加载小程序数据与核心模块 -->
+  <script>
+    (function () {
+      var mods = {};
+      window.__mods = mods;
+      window.module = { exports: {} };
+      window.exports = window.module.exports;
+      window.__reg = function (name) {
+        mods[name] = window.module.exports;
+        window.module = { exports: {} };
+        window.exports = window.module.exports;
+      };
+      window.require = function (p) {
+        var key = String(p).split('/').pop().replace(/\.js$/, '');
+        if (!(key in mods)) throw new Error('未加载模块: ' + p);
+        return mods[key];
+      };
+    })();
+  </script>
+  <script src="../miniprogram/data/answers.js"></script><script>__reg('answers')</script>
+  <script src="../miniprogram/libs/relationship.min.js"></script><script>__reg('relationship.min')</script>
+  <script src="../miniprogram/libs/relationship-mode.min.js"></script><script>__reg('relationship-mode.min')</script>
+  <script src="../miniprogram/utils/data.js"></script><script>__reg('data')</script>
+  <script src="../miniprogram/utils/relation.js"></script><script>__reg('relation')</script>
+  <script src="../miniprogram/utils/quiz.js"></script><script>__reg('quiz')</script>
+  <script src="../miniprogram/utils/card.js"></script><script>__reg('card')</script>
+  <script src="./app.js"></script>
+</body>
+</html>

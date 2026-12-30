@@ -1,18 +1,19 @@
-/* 全局设计令牌
- * 朱砂底 #9E1B1B · 春联红 #C8322B · 洒金 #E9B949 · 宣纸 #FFF6E6 · 墨 #2B1A14
- * 标题用宋体（春联、红包上的字体气质），正文用系统黑体
+/* 全局设计令牌 · 素笺淡墨（克制低饱和）
+ * 纸底 #F7F5F0 · 卡片白 #FFFFFF · 柔灰 #EFECE5 · 细线 #E6E1D8
+ * 墨黑 #1F1D1A · 次墨 #6E6A63 · 点缀朱砂 #B83B32
  */
 page {
-  --red-deep: #9E1B1B;
-  --red: #C8322B;
-  --gold: #E9B949;
-  --gold-soft: #F6DC9B;
-  --paper: #FFF6E6;
-  --ink: #2B1A14;
-  --ink-soft: #7A5A48;
-  --wechat-green: #95EC69;
+  --bg: #F7F5F0;
+  --surface: #FFFFFF;
+  --surface-soft: #EFECE5;
+  --line: #E6E1D8;
+  --ink: #1F1D1A;
+  --ink-soft: #6E6A63;
+  --ink-faint: #9E9990;
+  --accent: #B83B32;
+  --accent-soft: rgba(184, 59, 50, 0.08);
 
-  background: var(--red-deep);
+  background: var(--bg);
   color: var(--ink);
   font-family: -apple-system, "PingFang SC", "Helvetica Neue", "Microsoft YaHei", sans-serif;
   font-size: 30rpx;
@@ -21,24 +22,23 @@ page {
 
 .serif {
   font-family: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", serif;
-  font-weight: 900;
+  font-weight: 700;
 }
 
 .container {
-  padding: 32rpx 32rpx 80rpx;
+  padding: 28rpx 32rpx 80rpx;
   box-sizing: border-box;
   min-height: 100vh;
 }
 
-/* 金色描边的宣纸块 */
+/* 素纸卡片 */
 .paper {
-  background: var(--paper);
-  border-radius: 12rpx;
-  border: 4rpx solid var(--gold);
+  background: var(--surface);
+  border-radius: 16rpx;
+  border: 2rpx solid var(--line);
   padding: 28rpx;
 }
 
-/* 按钮：去掉原生样式 */
 button {
   margin: 0;
   padding: 0;
@@ -57,14 +57,13 @@ button::after { border: none; }
   justify-content: center;
   height: 88rpx;
   padding: 0 32rpx;
-  border-radius: 44rpx;
+  border-radius: 16rpx;
   font-size: 30rpx;
   font-weight: 600;
 }
-.btn-gold { background: var(--gold); color: var(--red-deep); }
-.btn-ghost { border: 2rpx solid var(--gold); color: var(--gold); }
-.btn-red { background: var(--red); color: #fff; }
-.btn-hover { opacity: 0.8; }
+.btn-gold { background: var(--ink); color: #FFFFFF; }
+.btn-ghost { background: var(--surface); border: 2rpx solid var(--line); color: var(--ink); }
+.btn-red { background: var(--accent); color: #FFFFFF; }
+.btn-hover { opacity: 0.78; }
 
 .muted { color: var(--ink-soft); }
-.gold { color: var(--gold); }

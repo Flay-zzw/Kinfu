@@ -8,11 +8,11 @@
     "pages/card/card"
   ],
   "window": {
-    "navigationBarBackgroundColor": "#9E1B1B",
-    "navigationBarTextStyle": "white",
+    "navigationBarBackgroundColor": "#F7F5F0",
+    "navigationBarTextStyle": "black",
     "navigationBarTitleText": "春节生存指南",
-    "backgroundColor": "#9E1B1B",
-    "backgroundTextStyle": "light"
+    "backgroundColor": "#F7F5F0",
+    "backgroundTextStyle": "dark"
   },
   "style": "v2",
   "sitemapLocation": "sitemap.json",
