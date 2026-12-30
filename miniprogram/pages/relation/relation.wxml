@@ -1,0 +1,152 @@
+<view class="container rel-page">
+  <!-- 顶部功能切换 -->
+  <view class="mode-tabs">
+    <view class="mode-tab {{tab === 'calc' ? 'mode-tab-active' : ''}}" data-tab="calc" bindtap="onSwitchTab">
+      按关系算称呼
+    </view>
+    <view class="mode-tab {{tab === 'lookup' ? 'mode-tab-active' : ''}}" data-tab="lookup" bindtap="onSwitchTab">
+      输入称呼查关系
+    </view>
+  </view>
+
+  <!-- 模式一：按关系算称呼 -->
+  <block wx:if="{{tab === 'calc'}}">
+    <!-- 性别与地区条 -->
+    <view class="opts-row">
+      <view class="seg">
+        <view class="seg-btn {{sex === 1 ? 'seg-active' : ''}}" data-sex="1" bindtap="onSetSex">我是男</view>
+        <view class="seg-btn {{sex === 0 ? 'seg-active' : ''}}" data-sex="0" bindtap="onSetSex">我是女</view>
+      </view>
+      <view class="seg">
+        <view
+          class="seg-btn {{region === item.key ? 'seg-active' : ''}}"
+          wx:for="{{regions}}"
+          wx:key="key"
+          data-region="{{item.key}}"
+          bindtap="onSetRegion"
+        >{{item.name}}</view>
+      </view>
+    </view>
+
+    <!-- 计算结果显示屏 -->
+    <view class="screen paper">
+      <view class="screen-top">
+        <text class="dir-tag">{{reverse ? '对方叫我' : '我叫对方'}}</text>
+        <view class="swap-btn" bindtap="onToggleReverse" hover-class="btn-hover">⇄ 互换谁叫谁</view>
+      </view>
+
+      <view class="chain-text" wx:if="{{expression}}">{{expression}}</view>
+      <view class="chain-placeholder" wx:else>点下方按钮，像按计算器一样拼出亲戚关系</view>
+
+      <view class="result-area">
+        <view class="result-main serif" wx:if="{{primaryText}}">{{primaryText}}</view>
+        <view class="result-empty" wx:elif="{{chain.length}}">
+          关系太绕或太远啦，按辈分礼貌喊一声叔叔阿姨 / 哥姐准没错
+        </view>
+        <view class="result-idle serif" wx:else>该叫啥？</view>
+      </view>
+
+      <view class="other-line" wx:if="{{otherText}}">
+        {{reverse ? '我该叫对方' : '对方该叫我'}}：<text class="other-val">{{otherText}}</text>
+      </view>
+
+      <view class="region-line" wx:if="{{regionDiffs.length}}">
+        <text class="region-item" wx:for="{{regionDiffs}}" wx:key="region">
+          {{item.region}}常叫：{{item.text}}
+        </text>
+      </view>
+
+      <view class="screen-actions" wx:if="{{primaryText}}">
+        <view class="mini-act" bindtap="onCopyResult" hover-class="btn-hover">📋 复制结果</view>
+        <view class="mini-act mini-act-red" bindtap="onMakeCard" hover-class="btn-hover">🖼 存称呼卡</view>
+      </view>
+    </view>
+
+    <!-- 关系按键板 4x3 -->
+    <view class="keypad">
+      <view
+        class="key {{item.disabled ? 'key-disabled' : ''}}"
+        wx:for="{{keypad}}"
+        wx:key="short"
+        data-text="{{item.text}}"
+        data-disabled="{{item.disabled}}"
+        bindtap="onPressKey"
+        hover-class="{{item.disabled ? '' : 'key-hover'}}"
+      >
+        <text class="key-short serif">{{item.short}}</text>
+        <text class="key-sub">{{item.text}}</text>
+      </view>
+      <view class="key key-func" bindtap="onBackspace" hover-class="key-hover">
+        <text class="key-short">⌫</text>
+        <text class="key-sub">退格</text>
+      </view>
+      <view class="key key-clear" bindtap="onClear" hover-class="key-hover">
+        <text class="key-short serif">C</text>
+        <text class="key-sub">清空</text>
+      </view>
+    </view>
+
+    <!-- 常见难题速算 -->
+    <view class="presets">
+      <view class="presets-title">常见容易叫错的（点一下直接算）：</view>
+      <view class="chip-wrap">
+        <view
+          class="chip"
+          wx:for="{{presets}}"
+          wx:key="label"
+          data-index="{{index}}"
+          bindtap="onPreset"
+          hover-class="btn-hover"
+        >{{item.label}}</view>
+      </view>
+    </view>
+  </block>
+
+  <!-- 模式二：输入称呼反查关系 -->
+  <block wx:else>
+    <view class="lookup-bar">
+      <input
+        class="lookup-input"
+        placeholder="输入称呼，如：舅公、连襟、表叔"
+        placeholder-class="lookup-placeholder"
+        value="{{lookupWord}}"
+        bindinput="onLookupInput"
+        bindconfirm="onDoLookup"
+        confirm-type="search"
+      />
+      <view class="lookup-btn" bindtap="onDoLookup" hover-class="btn-hover">查关系</view>
+    </view>
+
+    <view class="chip-wrap lookup-chips">
+      <view
+        class="chip"
+        wx:for="{{lookupExamples}}"
+        wx:key="*this"
+        data-word="{{item}}"
+        bindtap="onTapLookupExample"
+        hover-class="btn-hover"
+      >{{item}}</view>
+    </view>
+
+    <view class="paper lookup-card" wx:if="{{lookupQueried}}">
+      <view class="lookup-title serif">「{{lookupQueried}}」是谁？</view>
+      <block wx:if="{{lookupChains.length}}">
+        <view class="lookup-item" wx:for="{{lookupChains}}" wx:key="*this">
+          <text class="lookup-bullet">•</text>
+          <text class="lookup-chain">{{item}}</text>
+        </view>
+        <view class="other-line" wx:if="{{lookupReverseText}}">
+          对方叫我（{{sex === 1 ? '男' : '女'}}）：<text class="other-val">{{lookupReverseText}}</text>
+        </view>
+      </block>
+      <view class="muted lookup-empty" wx:else>
+        没查到这个称呼，换个常见叫法试试（如 伯母、姨夫、舅公、堂嫂）
+      </view>
+    </view>
+
+    <view class="paper lookup-card" wx:else>
+      <view class="lookup-title serif">亲戚自报家门听懵了？</view>
+      <view class="muted lookup-empty">输入对方称呼，立刻帮你翻成「爸爸的妈妈的兄弟」这种白话关系链。</view>
+    </view>
+  </block>
+</view>

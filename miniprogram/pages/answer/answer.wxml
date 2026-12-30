@@ -1,0 +1,99 @@
+<view class="container answer-page" wx:if="{{cat}}">
+  <!-- 亲戚原话气泡 -->
+  <view class="ask-box" bindtap="onNextAsk" hover-class="btn-hover">
+    <view class="ask-head">
+      <text class="ask-tag">{{cat.icon}} 亲戚发问</text>
+      <text class="ask-tip" wx:if="{{cat.ask.length > 1}}">点此换个问法 ({{askIndex + 1}}/{{cat.ask.length}})</text>
+    </view>
+    <view class="ask-quote serif">「{{currentAsk}}」</view>
+  </view>
+
+  <!-- 风格筛选（2行×3列，全部可见） -->
+  <view class="style-grid">
+    <view
+      class="style-pill {{activeStyle === item.key ? 'style-active' : ''}}"
+      wx:for="{{styleTabs}}"
+      wx:key="key"
+      data-key="{{item.key}}"
+      bindtap="onSelectStyle"
+    >
+      {{item.label}}
+    </view>
+  </view>
+
+  <!-- 主回答锦囊卡 -->
+  <view class="card paper" wx:if="{{current}}">
+    <view class="card-meta">
+      <view class="meta-left">
+        <text class="meta-style">{{current.styleLabel}}</text>
+        <text class="meta-hot hot-{{current.hot}}">{{current.hotIcon}} {{current.hotName}}</text>
+      </view>
+      <text class="meta-idx">{{currentIndex + 1}} / {{list.length}}</text>
+    </view>
+
+    <!-- 🌶️🌶️🌶️ 未解锁态 -->
+    <view class="locked-box" wx:if="{{current.locked}}">
+      <view class="seal serif">三辣绝杀 · 封</view>
+      <view class="locked-desc">这句话后劲较大，请酌情使用</view>
+      <view class="locked-sub muted">转发给一位好友即可永久解锁全套 18 条三辣狠话</view>
+      <button
+        class="btn btn-red unlock-btn"
+        open-type="share"
+        data-action="unlock"
+        hover-class="btn-hover"
+      >转发给战友，立刻解锁</button>
+    </view>
+
+    <!-- 正常展示态 -->
+    <view class="card-body" wx:else>
+      <view class="answer-text">{{current.text}}</view>
+      <view class="answer-id muted">编号 {{current.id}}</view>
+    </view>
+  </view>
+
+  <!-- 核心操作区 -->
+  <view class="actions" wx:if="{{current}}">
+    <button class="btn btn-gold act-btn" bindtap="onNext" hover-class="btn-hover">
+      🎲 换一句
+    </button>
+    <button
+      class="btn btn-ghost act-btn"
+      bindtap="onCopy"
+      hover-class="btn-hover"
+      wx:if="{{!current.locked}}"
+    >
+      📋 复制
+    </button>
+    <button
+      class="btn btn-ghost act-btn"
+      bindtap="onMakeCard"
+      hover-class="btn-hover"
+      wx:if="{{!current.locked}}"
+    >
+      🖼 存卡片
+    </button>
+  </view>
+
+  <!-- 本类列表速览 -->
+  <view class="list-section">
+    <view class="list-head">
+      <text class="list-title serif">本组全部回法（{{list.length}} 条）</text>
+      <text class="list-hint" bindtap="onBackList">换个问题 ›</text>
+    </view>
+    <view
+      class="list-item {{index === currentIndex ? 'list-item-active' : ''}}"
+      wx:for="{{list}}"
+      wx:key="id"
+      data-index="{{index}}"
+      bindtap="onPickItem"
+    >
+      <view class="item-top">
+        <text class="item-style">{{item.styleLabel}}</text>
+        <text class="item-hot">{{item.hotIcon}}</text>
+      </view>
+      <view class="item-text {{item.locked ? 'item-locked' : ''}}">
+        {{item.locked ? '🔒 三辣绝杀话术，点击上方解锁后查看' : item.text}}
+      </view>
+    </view>
+  </view>
+</view>

@@ -1,0 +1,70 @@
+/* 全局设计令牌
+ * 朱砂底 #9E1B1B · 春联红 #C8322B · 洒金 #E9B949 · 宣纸 #FFF6E6 · 墨 #2B1A14
+ * 标题用宋体（春联、红包上的字体气质），正文用系统黑体
+ */
+page {
+  --red-deep: #9E1B1B;
+  --red: #C8322B;
+  --gold: #E9B949;
+  --gold-soft: #F6DC9B;
+  --paper: #FFF6E6;
+  --ink: #2B1A14;
+  --ink-soft: #7A5A48;
+  --wechat-green: #95EC69;
+
+  background: var(--red-deep);
+  color: var(--ink);
+  font-family: -apple-system, "PingFang SC", "Helvetica Neue", "Microsoft YaHei", sans-serif;
+  font-size: 30rpx;
+  line-height: 1.6;
+}
+
+.serif {
+  font-family: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", serif;
+  font-weight: 900;
+}
+
+.container {
+  padding: 32rpx 32rpx 80rpx;
+  box-sizing: border-box;
+  min-height: 100vh;
+}
+
+/* 金色描边的宣纸块 */
+.paper {
+  background: var(--paper);
+  border-radius: 12rpx;
+  border: 4rpx solid var(--gold);
+  padding: 28rpx;
+}
+
+/* 按钮：去掉原生样式 */
+button {
+  margin: 0;
+  padding: 0;
+  line-height: inherit;
+  background: none;
+  border-radius: 0;
+  font-size: inherit;
+  color: inherit;
+  font-weight: inherit;
+}
+button::after { border: none; }
+
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 88rpx;
+  padding: 0 32rpx;
+  border-radius: 44rpx;
+  font-size: 30rpx;
+  font-weight: 600;
+}
+.btn-gold { background: var(--gold); color: var(--red-deep); }
+.btn-ghost { border: 2rpx solid var(--gold); color: var(--gold); }
+.btn-red { background: var(--red); color: #fff; }
+.btn-hover { opacity: 0.8; }
+
+.muted { color: var(--ink-soft); }
+.gold { color: var(--gold); }

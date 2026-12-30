@@ -1,0 +1,42 @@
+<view class="container card-page">
+  <!-- 样式切换 -->
+  <view class="theme-bar">
+    <view
+      class="theme-pill {{theme === 'paper' ? 'theme-active' : ''}}"
+      data-theme="paper"
+      bindtap="onSwitchTheme"
+    >📜 宣纸金边</view>
+    <view
+      class="theme-pill {{theme === 'red' ? 'theme-active' : ''}}"
+      data-theme="red"
+      bindtap="onSwitchTheme"
+    >🧧 红金春联</view>
+  </view>
+
+  <!-- 预览区：生成后展示可长按转发的图片 -->
+  <view class="preview-wrap">
+    <image
+      wx:if="{{imgUrl}}"
+      class="preview-img"
+      src="{{imgUrl}}"
+      mode="widthFix"
+      show-menu-by-longpress="true"
+      bindtap="onPreview"
+    />
+    <view class="preview-loading" wx:else>正在挥毫生成卡片…</view>
+  </view>
+
+  <view class="tip">长按图片可直接发给微信好友或保存</view>
+
+  <view class="card-actions">
+    <button class="btn btn-gold act-btn" bindtap="onSave" hover-class="btn-hover">
+      💾 保存到相册
+    </button>
+    <button class="btn btn-ghost act-btn" open-type="share" hover-class="btn-hover">
+      📤 转发给好友
+    </button>
+  </view>
+
+  <!-- 离屏高清 Canvas 2D -->
+  <canvas type="2d" id="cardCanvas" class="offscreen-canvas" />
+</view>

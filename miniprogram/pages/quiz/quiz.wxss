@@ -1,0 +1,254 @@
+.quiz-page { padding-top: 24rpx; }
+
+/* 开始页 */
+.intro-card {
+  padding: 52rpx 34rpx 44rpx;
+  text-align: center;
+  margin-top: 40rpx;
+}
+.intro-badge {
+  display: inline-block;
+  background: var(--red);
+  color: var(--gold);
+  border: 2rpx solid var(--gold);
+  padding: 8rpx 28rpx;
+  border-radius: 32rpx;
+  font-size: 24rpx;
+  letter-spacing: 3rpx;
+  margin-bottom: 24rpx;
+}
+.intro-title {
+  font-size: 56rpx;
+  color: var(--red-deep);
+  letter-spacing: 4rpx;
+}
+.intro-desc {
+  margin-top: 24rpx;
+  font-size: 28rpx;
+  color: var(--ink-soft);
+  line-height: 1.75;
+  text-align: left;
+}
+.best-box {
+  margin-top: 28rpx;
+  padding: 16rpx 22rpx;
+  background: rgba(233, 185, 73, 0.2);
+  border-radius: 10rpx;
+  font-size: 26rpx;
+}
+.best-label { color: var(--ink-soft); }
+.best-val { color: var(--red-deep); }
+.start-btn {
+  margin-top: 40rpx;
+  width: 100%;
+}
+
+/* 答题进度 */
+.progress-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12rpx;
+  color: var(--gold-soft);
+  font-size: 25rpx;
+}
+.progress-cat {
+  color: var(--gold);
+  font-weight: 600;
+}
+.progress-track {
+  height: 10rpx;
+  background: rgba(0, 0, 0, 0.22);
+  border-radius: 6rpx;
+  overflow: hidden;
+  margin-bottom: 26rpx;
+}
+.progress-fill {
+  height: 100%;
+  background: var(--gold);
+  border-radius: 6rpx;
+  transition: width 0.25s ease;
+}
+
+/* 问题气泡 */
+.q-card {
+  background: var(--red);
+  border: 3rpx solid var(--gold);
+  border-radius: 14rpx;
+  padding: 26rpx 28rpx;
+  margin-bottom: 24rpx;
+}
+.q-who {
+  font-size: 24rpx;
+  color: var(--gold-soft);
+  margin-bottom: 10rpx;
+}
+.q-ask {
+  font-size: 40rpx;
+  color: #FFFDF8;
+  line-height: 1.4;
+}
+
+/* 选项 */
+.opt-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18rpx;
+}
+.opt-item {
+  display: flex;
+  align-items: flex-start;
+  background: var(--paper);
+  border: 3rpx solid rgba(233, 185, 73, 0.6);
+  border-radius: 12rpx;
+  padding: 24rpx 24rpx;
+}
+.opt-picked {
+  border-color: var(--gold);
+  background: #FFF1CC;
+  box-shadow: 0 6rpx 18rpx rgba(0, 0, 0, 0.16);
+}
+.opt-dim {
+  opacity: 0.52;
+}
+.opt-letter {
+  width: 48rpx;
+  height: 48rpx;
+  border-radius: 24rpx;
+  background: rgba(158, 27, 27, 0.12);
+  color: var(--red-deep);
+  font-size: 26rpx;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-right: 18rpx;
+  margin-top: 2rpx;
+}
+.opt-picked .opt-letter {
+  background: var(--red);
+  color: var(--gold);
+}
+.opt-content { flex: 1; }
+.opt-text {
+  font-size: 29rpx;
+  color: var(--ink);
+  line-height: 1.55;
+}
+.opt-style {
+  margin-top: 10rpx;
+  font-size: 23rpx;
+  color: var(--red);
+  font-weight: 600;
+}
+
+/* 反应与下一题 */
+.reaction {
+  margin-top: 26rpx;
+  padding: 24rpx 26rpx;
+}
+.reaction-tag {
+  font-size: 22rpx;
+  color: var(--red);
+  font-weight: 700;
+  margin-bottom: 6rpx;
+}
+.reaction-text {
+  font-size: 28rpx;
+  color: var(--ink);
+  line-height: 1.55;
+}
+.next-btn {
+  margin-top: 24rpx;
+  width: 100%;
+}
+
+/* 结果页 */
+.result-card {
+  padding: 40rpx 30rpx 34rpx;
+  text-align: center;
+}
+.res-top {
+  font-size: 25rpx;
+  color: var(--ink-soft);
+}
+.res-title {
+  margin-top: 10rpx;
+  font-size: 64rpx;
+  color: var(--red-deep);
+  letter-spacing: 4rpx;
+  line-height: 1.2;
+}
+.res-badge {
+  display: inline-block;
+  margin-top: 18rpx;
+  background: rgba(158, 27, 27, 0.1);
+  color: var(--red-deep);
+  font-size: 25rpx;
+  font-weight: 600;
+  padding: 8rpx 26rpx;
+  border-radius: 28rpx;
+}
+.res-summary {
+  margin-top: 26rpx;
+  padding: 22rpx 24rpx;
+  background: rgba(200, 50, 43, 0.07);
+  border-radius: 10rpx;
+  font-size: 28rpx;
+  color: var(--ink);
+  line-height: 1.65;
+  text-align: left;
+}
+
+.bars {
+  margin-top: 30rpx;
+  text-align: left;
+}
+.bars-head {
+  font-size: 24rpx;
+  color: var(--ink-soft);
+  margin-bottom: 16rpx;
+}
+.bar-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 14rpx;
+}
+.bar-label {
+  width: 150rpx;
+  font-size: 24rpx;
+  color: var(--ink);
+  flex-shrink: 0;
+}
+.bar-track {
+  flex: 1;
+  height: 18rpx;
+  background: rgba(158, 27, 27, 0.12);
+  border-radius: 9rpx;
+  overflow: hidden;
+  margin: 0 16rpx;
+}
+.bar-fill {
+  height: 100%;
+  background: var(--red);
+  border-radius: 9rpx;
+}
+.bar-count {
+  width: 72rpx;
+  text-align: right;
+  font-size: 23rpx;
+  color: var(--ink-soft);
+  flex-shrink: 0;
+}
+
+.res-actions {
+  display: flex;
+  gap: 20rpx;
+  margin-top: 26rpx;
+}
+.act-btn { flex: 1; }
+.retry-btn {
+  margin-top: 20rpx;
+  width: 100%;
+}

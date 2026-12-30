@@ -1,0 +1,70 @@
+.card-page {
+  padding-top: 20rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.theme-bar {
+  display: flex;
+  gap: 20rpx;
+  margin-bottom: 26rpx;
+}
+.theme-pill {
+  padding: 12rpx 32rpx;
+  border-radius: 36rpx;
+  font-size: 26rpx;
+  color: var(--gold-soft);
+  border: 2rpx solid rgba(233, 185, 73, 0.55);
+  background: rgba(0, 0, 0, 0.16);
+}
+.theme-active {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: var(--red-deep);
+  font-weight: 700;
+}
+
+.preview-wrap {
+  width: 600rpx;
+  min-height: 840rpx;
+  border-radius: 16rpx;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 16rpx 40rpx rgba(0, 0, 0, 0.35);
+}
+.preview-img {
+  width: 600rpx;
+  display: block;
+}
+.preview-loading {
+  color: var(--gold-soft);
+  font-size: 28rpx;
+}
+
+.tip {
+  margin-top: 20rpx;
+  font-size: 23rpx;
+  color: var(--gold-soft);
+  opacity: 0.85;
+}
+
+.card-actions {
+  width: 600rpx;
+  display: flex;
+  gap: 20rpx;
+  margin-top: 26rpx;
+}
+.act-btn {
+  flex: 1;
+}
+
+.offscreen-canvas {
+  position: fixed;
+  left: -9999px;
+  top: 0;
+  width: 600px;
+  height: 840px;
+}

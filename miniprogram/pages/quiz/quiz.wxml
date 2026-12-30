@@ -1,0 +1,96 @@
+<view class="container quiz-page">
+  <!-- 阶段 1：开始页 -->
+  <view class="intro" wx:if="{{phase === 'intro'}}">
+    <view class="paper intro-card">
+      <view class="intro-badge serif">过年实战模拟</view>
+      <view class="intro-title serif">防御等级测试</view>
+      <view class="intro-desc">
+        亲戚轮番上阵连问 10 题，凭直觉选你最想回的那一句。看看今年回家，你是「太极宗师」「嘴硬王者」还是「发疯艺术家」。
+      </view>
+      <view class="best-box" wx:if="{{best}}">
+        <text class="best-label">上次战绩：</text>
+        <text class="best-val serif">{{best.title}}（{{best.score}} 分）</text>
+      </view>
+      <button class="btn btn-red start-btn" bindtap="onStart" hover-class="btn-hover">
+        开始接招（共 10 题）
+      </button>
+    </view>
+  </view>
+
+  <!-- 阶段 2：答题中 -->
+  <view class="playing" wx:elif="{{phase === 'playing' && current}}">
+    <view class="progress-row">
+      <text class="progress-text">第 {{step + 1}} / {{total}} 题</text>
+      <text class="progress-cat">{{current.catIcon}} {{current.catName}}</text>
+    </view>
+    <view class="progress-track">
+      <view class="progress-fill" style="width: {{progressPct}}%;"></view>
+    </view>
+
+    <!-- 亲戚连环发问气泡 -->
+    <view class="q-card">
+      <view class="q-who">{{current.relative}} 笑眯眯地问你：</view>
+      <view class="q-ask serif">「{{current.ask}}」</view>
+    </view>
+
+    <!-- 4 个回复选项 -->
+    <view class="opt-list">
+      <view
+        class="opt-item {{pickedIndex === index ? 'opt-picked' : ''}} {{pickedIndex >= 0 && pickedIndex !== index ? 'opt-dim' : ''}}"
+        wx:for="{{current.options}}"
+        wx:key="id"
+        data-index="{{index}}"
+        bindtap="onPick"
+      >
+        <view class="opt-letter">{{item.letter}}</view>
+        <view class="opt-content">
+          <view class="opt-text">{{item.text}}</view>
+          <view class="opt-style" wx:if="{{pickedIndex === index}}">{{item.styleLabel}}</view>
+        </view>
+      </view>
+    </view>
+
+    <!-- 选完后的亲戚即时反应 -->
+    <view class="reaction paper" wx:if="{{pickedIndex >= 0}}">
+      <view class="reaction-tag">现场战报</view>
+      <view class="reaction-text">{{reactionText}}</view>
+      <button class="btn btn-red next-btn" bindtap="onNext" hover-class="btn-hover">
+        {{step + 1 >= total ? '揭晓我的防御称号' : '接下一招 →'}}
+      </button>
+    </view>
+  </view>
+
+  <!-- 阶段 3：结果战绩页 -->
+  <view class="result" wx:elif="{{phase === 'result' && result}}">
+    <view class="paper result-card">
+      <view class="res-top">你的过年防御称号</view>
+      <view class="res-title serif">{{result.title}}</view>
+      <view class="res-badge">{{result.rank}} · 防御力 {{result.score}} 分</view>
+      <view class="res-summary">{{result.summary}}</view>
+
+      <view class="bars">
+        <view class="bars-head">你的应对流派分布</view>
+        <view class="bar-row" wx:for="{{result.bars}}" wx:key="key">
+          <text class="bar-label">{{item.label}}</text>
+          <view class="bar-track">
+            <view class="bar-fill" style="width: {{item.pct}}%;"></view>
+          </view>
+          <text class="bar-count">{{item.count}} 题</text>
+        </view>
+      </view>
+    </view>
+
+    <view class="res-actions">
+      <button class="btn btn-gold act-btn" bindtap="onMakeCard" hover-class="btn-hover">
+        🖼 生成战绩卡
+      </button>
+      <button class="btn btn-ghost act-btn" open-type="share" hover-class="btn-hover">
+        📤 喊好友来测
+      </button>
+    </view>
+
+    <button class="btn btn-ghost retry-btn" bindtap="onStart" hover-class="btn-hover">
+      🔄 再来一局（换 10 道新题）
+    </button>
+  </view>
+</view>

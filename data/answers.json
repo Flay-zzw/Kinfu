@@ -1,0 +1,1436 @@
+{
+ "styles": {
+  "eq": "😇 高情商",
+  "funny": "😏 幽默",
+  "savage": "🔥 毒舌",
+  "dumb": "🫠 装傻",
+  "crazy": "🤪 发疯"
+ },
+ "categories": [
+  {
+   "id": "salary",
+   "icon": "💰",
+   "name": "工资",
+   "ask": [
+    "一个月挣多少啊？",
+    "年薪多少？",
+    "工资到手多少？"
+   ]
+  },
+  {
+   "id": "partner",
+   "icon": "💘",
+   "name": "对象",
+   "ask": [
+    "有对象了没？",
+    "谈朋友了吗？"
+   ]
+  },
+  {
+   "id": "marriage",
+   "icon": "💍",
+   "name": "结婚",
+   "ask": [
+    "什么时候结婚啊？",
+    "打算啥时候办事？"
+   ]
+  },
+  {
+   "id": "baby",
+   "icon": "👶",
+   "name": "生娃",
+   "ask": [
+    "什么时候要孩子？",
+    "该生一个了吧？"
+   ]
+  },
+  {
+   "id": "house",
+   "icon": "🏠",
+   "name": "买房",
+   "ask": [
+    "房子买了没？",
+    "在城里买房了吗？"
+   ]
+  },
+  {
+   "id": "car",
+   "icon": "🚗",
+   "name": "买车",
+   "ask": [
+    "怎么还没买车？",
+    "开车回来的吗？"
+   ]
+  },
+  {
+   "id": "civil",
+   "icon": "🏛️",
+   "name": "考公",
+   "ask": [
+    "考个公务员多稳定啊",
+    "有没有考编？"
+   ]
+  },
+  {
+   "id": "grades",
+   "icon": "📝",
+   "name": "成绩",
+   "ask": [
+    "期末考了第几名？",
+    "这次考了多少分？"
+   ]
+  },
+  {
+   "id": "future",
+   "icon": "🎓",
+   "name": "毕业去向",
+   "ask": [
+    "毕业了打算干啥？",
+    "考研了没？"
+   ]
+  },
+  {
+   "id": "weight",
+   "icon": "⚖️",
+   "name": "身材",
+   "ask": [
+    "是不是又胖了？",
+    "怎么瘦成这样？"
+   ]
+  },
+  {
+   "id": "age",
+   "icon": "⏳",
+   "name": "年龄",
+   "ask": [
+    "都多大了还不着急？",
+    "过了年又大一岁了吧？"
+   ]
+  },
+  {
+   "id": "compare",
+   "icon": "🆚",
+   "name": "别人家孩子",
+   "ask": [
+    "你看人家XX……",
+    "人家孩子都……"
+   ]
+  },
+  {
+   "id": "bonus",
+   "icon": "🧧",
+   "name": "年终奖",
+   "ask": [
+    "年终奖发了多少？",
+    "今年奖金多不多？"
+   ]
+  },
+  {
+   "id": "hometown",
+   "icon": "🏡",
+   "name": "回老家",
+   "ask": [
+    "回老家发展吧，大城市有啥好",
+    "打算一直在外面漂着？"
+   ]
+  },
+  {
+   "id": "blinddate",
+   "icon": "🫣",
+   "name": "相亲",
+   "ask": [
+    "给你介绍一个，见见呗",
+    "我认识个小伙/姑娘挺不错"
+   ]
+  },
+  {
+   "id": "job",
+   "icon": "💼",
+   "name": "工作",
+   "ask": [
+    "在哪上班？干的啥？",
+    "工作累不累？"
+   ]
+  },
+  {
+   "id": "savings",
+   "icon": "🏦",
+   "name": "存款",
+   "ask": [
+    "存了多少钱了？",
+    "手里有点积蓄没？"
+   ]
+  },
+  {
+   "id": "phone",
+   "icon": "📱",
+   "name": "玩手机",
+   "ask": [
+    "一天到晚就知道玩手机",
+    "放下手机说会儿话"
+   ]
+  }
+ ],
+ "answers": [
+  {
+   "cat": "salary",
+   "style": "eq",
+   "hot": 1,
+   "text": "够花，还能给您包个红包，您就放心吧！",
+   "id": "salary-01"
+  },
+  {
+   "cat": "salary",
+   "style": "eq",
+   "hot": 1,
+   "text": "刚好够养活自己，不给家里添负担，这就是我最好的汇报~",
+   "id": "salary-02"
+  },
+  {
+   "cat": "salary",
+   "style": "funny",
+   "hot": 1,
+   "text": "说出来怕吓着您——主要是怕您跟我借钱。",
+   "id": "salary-03"
+  },
+  {
+   "cat": "salary",
+   "style": "funny",
+   "hot": 1,
+   "text": "工资是公司机密，我签了保密协议，说出来要赔钱的。",
+   "id": "salary-04"
+  },
+  {
+   "cat": "salary",
+   "style": "savage",
+   "hot": 2,
+   "text": "跟表哥差不多。哦对，表哥今年工作找到了吗？",
+   "id": "salary-05"
+  },
+  {
+   "cat": "salary",
+   "style": "savage",
+   "hot": 2,
+   "text": "您先说说您退休金多少，咱俩比比谁更体面。",
+   "id": "salary-06"
+  },
+  {
+   "cat": "salary",
+   "style": "savage",
+   "hot": 3,
+   "text": "够我过年不用去打听别人工资的程度。",
+   "id": "salary-07"
+  },
+  {
+   "cat": "salary",
+   "style": "dumb",
+   "hot": 1,
+   "text": "多少？哦您说饺子啊，我吃了二十多个了。",
+   "id": "salary-08"
+  },
+  {
+   "cat": "salary",
+   "style": "crazy",
+   "hot": 2,
+   "text": "工资？我是给公司上供的！一个月三千五，房租三千四，剩下一百块全买了这箱牛奶孝敬您！！",
+   "id": "salary-09"
+  },
+  {
+   "cat": "salary",
+   "style": "crazy",
+   "hot": 2,
+   "text": "别问了！一问我就想起老板画的饼！全是饼！我现在看到月饼都想哭！",
+   "id": "salary-10"
+  },
+  {
+   "cat": "partner",
+   "style": "eq",
+   "hot": 1,
+   "text": "缘分还在路上堵车呢，到了第一时间带回来给您过目。",
+   "id": "partner-01"
+  },
+  {
+   "cat": "partner",
+   "style": "eq",
+   "hot": 1,
+   "text": "在认真挑，要找个配得上咱家的，不能将就。",
+   "id": "partner-02"
+  },
+  {
+   "cat": "partner",
+   "style": "funny",
+   "hot": 1,
+   "text": "有啊，在手机里，二十几个，都是纸片人。",
+   "id": "partner-03"
+  },
+  {
+   "cat": "partner",
+   "style": "funny",
+   "hot": 1,
+   "text": "对象有，就是还没决定是谁。",
+   "id": "partner-04"
+  },
+  {
+   "cat": "partner",
+   "style": "savage",
+   "hot": 2,
+   "text": "没呢，我在向表姐学习，她挑得那么仔细，肯定有道理。",
+   "id": "partner-05"
+  },
+  {
+   "cat": "partner",
+   "style": "savage",
+   "hot": 2,
+   "text": "您这么关心，是手里有好的？没有的话这题咱就跳过吧。",
+   "id": "partner-06"
+  },
+  {
+   "cat": "partner",
+   "style": "savage",
+   "hot": 3,
+   "text": "找对象跟找工作一样，没合适的宁可空着，您家孩子不也是这么想的吗？",
+   "id": "partner-07"
+  },
+  {
+   "cat": "partner",
+   "style": "dumb",
+   "hot": 1,
+   "text": "对象？我对象棋挺有兴趣的，您来一盘吗？",
+   "id": "partner-08"
+  },
+  {
+   "cat": "partner",
+   "style": "crazy",
+   "hot": 2,
+   "text": "对象？我每天只跟甲方谈恋爱！虐恋！他改需求我改稿，他说爱我是假的！",
+   "id": "partner-09"
+  },
+  {
+   "cat": "partner",
+   "style": "crazy",
+   "hot": 2,
+   "text": "有！我对象是我的床！我们每天相拥八小时，她从来不催我结婚！",
+   "id": "partner-10"
+  },
+  {
+   "cat": "marriage",
+   "style": "eq",
+   "hot": 1,
+   "text": "结婚是大事，想好了一定提前请您坐主桌！",
+   "id": "marriage-01"
+  },
+  {
+   "cat": "marriage",
+   "style": "eq",
+   "hot": 1,
+   "text": "等遇到对的人，不用您催，我比谁都跑得快。",
+   "id": "marriage-02"
+  },
+  {
+   "cat": "marriage",
+   "style": "funny",
+   "hot": 1,
+   "text": "等份子钱回本了再说，这些年随出去的还没收回来呢。",
+   "id": "marriage-03"
+  },
+  {
+   "cat": "marriage",
+   "style": "funny",
+   "hot": 1,
+   "text": "我已经嫁给事业了，等它跟我离了再说。",
+   "id": "marriage-04"
+  },
+  {
+   "cat": "marriage",
+   "style": "savage",
+   "hot": 2,
+   "text": "结婚可以，您先赞助一下彩礼和首付？",
+   "id": "marriage-05"
+  },
+  {
+   "cat": "marriage",
+   "style": "savage",
+   "hot": 2,
+   "text": "现在离婚率这么高，我晚点结，帮咱家拉低一下数据。",
+   "id": "marriage-06"
+  },
+  {
+   "cat": "marriage",
+   "style": "savage",
+   "hot": 3,
+   "text": "不急，我看身边好多人都是将就着过，我想再挑挑。",
+   "id": "marriage-07"
+  },
+  {
+   "cat": "marriage",
+   "style": "dumb",
+   "hot": 1,
+   "text": "结婚？谁结婚？什么时候？要随多少？",
+   "id": "marriage-08"
+  },
+  {
+   "cat": "marriage",
+   "style": "crazy",
+   "hot": 2,
+   "text": "我连自己都养不活！结婚是要拉个人陪我一起吃泡面吗？我不能这么自私！",
+   "id": "marriage-09"
+  },
+  {
+   "cat": "marriage",
+   "style": "crazy",
+   "hot": 2,
+   "text": "房贷、车贷、彩礼三座大山！愚公移山都没我这么能扛！",
+   "id": "marriage-10"
+  },
+  {
+   "cat": "baby",
+   "style": "eq",
+   "hot": 1,
+   "text": "先把自己养明白了，再负责任地养一个小的。",
+   "id": "baby-01"
+  },
+  {
+   "cat": "baby",
+   "style": "eq",
+   "hot": 1,
+   "text": "这事我们有计划，到时候第一个给您报喜。",
+   "id": "baby-02"
+  },
+  {
+   "cat": "baby",
+   "style": "funny",
+   "hot": 1,
+   "text": "我自己还是个宝宝呢，宝宝不能生宝宝。",
+   "id": "baby-03"
+  },
+  {
+   "cat": "baby",
+   "style": "funny",
+   "hot": 1,
+   "text": "先养只猫练练手，目前猫还不太服我。",
+   "id": "baby-04"
+  },
+  {
+   "cat": "baby",
+   "style": "savage",
+   "hot": 2,
+   "text": "生了您帮带吗？带到上大学那种。",
+   "id": "baby-05"
+  },
+  {
+   "cat": "baby",
+   "style": "savage",
+   "hot": 2,
+   "text": "养大一个孩子要好几十万，您要是愿意出一半，明年就生。",
+   "id": "baby-06"
+  },
+  {
+   "cat": "baby",
+   "style": "savage",
+   "hot": 3,
+   "text": "您家孙子天天在家闹，我先去您家体验几天再决定。",
+   "id": "baby-07"
+  },
+  {
+   "cat": "baby",
+   "style": "dumb",
+   "hot": 1,
+   "text": "孩子？我就是孩子呀，压岁钱呢？",
+   "id": "baby-08"
+  },
+  {
+   "cat": "baby",
+   "style": "crazy",
+   "hot": 2,
+   "text": "生！马上生！但谁出奶粉钱！谁接送！谁辅导作业！谁！来！",
+   "id": "baby-09"
+  },
+  {
+   "cat": "baby",
+   "style": "crazy",
+   "hot": 2,
+   "text": "我连闹钟都起不来，半夜三点起来喂奶？我会跟孩子一起哭的！",
+   "id": "baby-10"
+  },
+  {
+   "cat": "house",
+   "style": "eq",
+   "hot": 1,
+   "text": "在攒首付了，争取早点在城里给您留个房间。",
+   "id": "house-01"
+  },
+  {
+   "cat": "house",
+   "style": "eq",
+   "hot": 1,
+   "text": "先租着，工作稳定了再看，买房也得看时机。",
+   "id": "house-02"
+  },
+  {
+   "cat": "house",
+   "style": "funny",
+   "hot": 1,
+   "text": "买了，在《我的世界》里，三层带花园。",
+   "id": "house-03"
+  },
+  {
+   "cat": "house",
+   "style": "funny",
+   "hot": 1,
+   "text": "买了一平米，卫生间那块，剩下的慢慢攒。",
+   "id": "house-04"
+  },
+  {
+   "cat": "house",
+   "style": "savage",
+   "hot": 2,
+   "text": "您赞助个首付，我明天就去签合同。",
+   "id": "house-05"
+  },
+  {
+   "cat": "house",
+   "style": "savage",
+   "hot": 2,
+   "text": "您家买得早，现在每个月还完房贷还剩多少？",
+   "id": "house-06"
+  },
+  {
+   "cat": "house",
+   "style": "savage",
+   "hot": 3,
+   "text": "现在房价跌了这么多，您家那套亏了不少吧？",
+   "id": "house-07"
+  },
+  {
+   "cat": "house",
+   "style": "dumb",
+   "hot": 1,
+   "text": "房？我房间挺好的，就是被我妈改成储物间了。",
+   "id": "house-08"
+  },
+  {
+   "cat": "house",
+   "style": "crazy",
+   "hot": 2,
+   "text": "三十年房贷！还完我都六十了！到时候房子比我还年轻！",
+   "id": "house-09"
+  },
+  {
+   "cat": "house",
+   "style": "crazy",
+   "hot": 2,
+   "text": "我交房租都心惊胆战！每个月一号我都要去庙里拜一拜！",
+   "id": "house-10"
+  },
+  {
+   "cat": "car",
+   "style": "eq",
+   "hot": 1,
+   "text": "城里地铁方便，停车又贵，暂时用不上。",
+   "id": "car-01"
+  },
+  {
+   "cat": "car",
+   "style": "eq",
+   "hot": 1,
+   "text": "在看呢，想选个合适的再买，不着急。",
+   "id": "car-02"
+  },
+  {
+   "cat": "car",
+   "style": "funny",
+   "hot": 1,
+   "text": "我有车啊，共享单车，全城都是我的车。",
+   "id": "car-03"
+  },
+  {
+   "cat": "car",
+   "style": "funny",
+   "hot": 1,
+   "text": "买车容易养车难，我现在养自己都费劲。",
+   "id": "car-04"
+  },
+  {
+   "cat": "car",
+   "style": "savage",
+   "hot": 2,
+   "text": "开车回来堵三个小时，就为了听您问一句工资？",
+   "id": "car-05"
+  },
+  {
+   "cat": "car",
+   "style": "savage",
+   "hot": 2,
+   "text": "您那车开了十来年了，啥时候换一辆？",
+   "id": "car-06"
+  },
+  {
+   "cat": "car",
+   "style": "savage",
+   "hot": 3,
+   "text": "车有啥好比的，开得开心最重要。对了，上次剐蹭那块修好了吗？",
+   "id": "car-07"
+  },
+  {
+   "cat": "car",
+   "style": "dumb",
+   "hot": 1,
+   "text": "车？我坐高铁回来的，可快了。",
+   "id": "car-08"
+  },
+  {
+   "cat": "car",
+   "style": "crazy",
+   "hot": 2,
+   "text": "我也想要车！我的工资只够买一个轮子！要四个轮子我得攒四年！",
+   "id": "car-09"
+  },
+  {
+   "cat": "car",
+   "style": "crazy",
+   "hot": 2,
+   "text": "我每天挤地铁挤成一张照片！我比任何一辆车都扁！",
+   "id": "car-10"
+  },
+  {
+   "cat": "civil",
+   "style": "eq",
+   "hot": 1,
+   "text": "考公确实稳定，我也在了解，先把手头工作做好。",
+   "id": "civil-01"
+  },
+  {
+   "cat": "civil",
+   "style": "eq",
+   "hot": 1,
+   "text": "谢谢关心，每个人有适合自己的路，我会认真考虑的。",
+   "id": "civil-02"
+  },
+  {
+   "cat": "civil",
+   "style": "funny",
+   "hot": 1,
+   "text": "考了，考场人比春运还多，我被挤出来了。",
+   "id": "civil-03"
+  },
+  {
+   "cat": "civil",
+   "style": "funny",
+   "hot": 1,
+   "text": "公务员太稳定了，我这人比较喜欢刺激。",
+   "id": "civil-04"
+  },
+  {
+   "cat": "civil",
+   "style": "savage",
+   "hot": 2,
+   "text": "您说得对，那您先帮我联系个编制？",
+   "id": "civil-05"
+  },
+  {
+   "cat": "civil",
+   "style": "savage",
+   "hot": 2,
+   "text": "要不您家孩子先考，考上了给我传授经验。",
+   "id": "civil-06"
+  },
+  {
+   "cat": "civil",
+   "style": "savage",
+   "hot": 3,
+   "text": "稳定是挺好，表弟考了三年了，今年上岸了吗？",
+   "id": "civil-07"
+  },
+  {
+   "cat": "civil",
+   "style": "dumb",
+   "hot": 1,
+   "text": "公务员？是在公园上班吗？那挺好，空气好。",
+   "id": "civil-08"
+  },
+  {
+   "cat": "civil",
+   "style": "crazy",
+   "hot": 2,
+   "text": "一刷题我就头疼！行测像天书！申论像遗书！",
+   "id": "civil-09"
+  },
+  {
+   "cat": "civil",
+   "style": "crazy",
+   "hot": 2,
+   "text": "几百万人抢一个饭碗！我抢不过！我连春运的票都抢不过！",
+   "id": "civil-10"
+  },
+  {
+   "cat": "grades",
+   "style": "eq",
+   "hot": 1,
+   "text": "比上次进步了几名，正在继续努力！",
+   "id": "grades-01"
+  },
+  {
+   "cat": "grades",
+   "style": "eq",
+   "hot": 1,
+   "text": "排名没那么重要，我在查漏补缺，学到东西最要紧。",
+   "id": "grades-02"
+  },
+  {
+   "cat": "grades",
+   "style": "funny",
+   "hot": 1,
+   "text": "第几名？正着数还是倒着数？",
+   "id": "grades-03"
+  },
+  {
+   "cat": "grades",
+   "style": "funny",
+   "hot": 1,
+   "text": "老师说我很有潜力——潜力就是还没发挥出来的意思。",
+   "id": "grades-04"
+  },
+  {
+   "cat": "grades",
+   "style": "savage",
+   "hot": 2,
+   "text": "您小时候考第几呀？有成绩单吗？我拍个照学习一下。",
+   "id": "grades-05"
+  },
+  {
+   "cat": "grades",
+   "style": "savage",
+   "hot": 2,
+   "text": "您家孩子当年考第几？我想参考一下。",
+   "id": "grades-06"
+  },
+  {
+   "cat": "grades",
+   "style": "savage",
+   "hot": 3,
+   "text": "过年不聊成绩，就像您过年不聊血压一样。",
+   "id": "grades-07"
+  },
+  {
+   "cat": "grades",
+   "style": "dumb",
+   "hot": 1,
+   "text": "考试？什么考试？我们放假了呀。",
+   "id": "grades-08"
+  },
+  {
+   "cat": "grades",
+   "style": "crazy",
+   "hot": 2,
+   "text": "别提成绩！一提我就想起那张卷子！红得跟春联一样！",
+   "id": "grades-09"
+  },
+  {
+   "cat": "grades",
+   "style": "crazy",
+   "hot": 2,
+   "text": "我数学考了三十分！三十分！那也是我熬夜熬出来的三十分！",
+   "id": "grades-10"
+  },
+  {
+   "cat": "future",
+   "style": "eq",
+   "hot": 1,
+   "text": "有几个方向在比较，确定了第一时间告诉您。",
+   "id": "future-01"
+  },
+  {
+   "cat": "future",
+   "style": "eq",
+   "hot": 1,
+   "text": "在准备了，先把手上的事做好，一步一步来。",
+   "id": "future-02"
+  },
+  {
+   "cat": "future",
+   "style": "funny",
+   "hot": 1,
+   "text": "打算先躺平几个月，养精蓄锐。",
+   "id": "future-03"
+  },
+  {
+   "cat": "future",
+   "style": "funny",
+   "hot": 1,
+   "text": "打算考研，读到研究生毕业，正好躲过找工作。",
+   "id": "future-04"
+  },
+  {
+   "cat": "future",
+   "style": "savage",
+   "hot": 2,
+   "text": "您有门路吗？有的话我听您的。",
+   "id": "future-05"
+  },
+  {
+   "cat": "future",
+   "style": "savage",
+   "hot": 2,
+   "text": "打算回来继承您家的产业，您看行吗？",
+   "id": "future-06"
+  },
+  {
+   "cat": "future",
+   "style": "savage",
+   "hot": 3,
+   "text": "您家孩子研究生毕业了，现在工作好找吗？我参考参考。",
+   "id": "future-07"
+  },
+  {
+   "cat": "future",
+   "style": "dumb",
+   "hot": 1,
+   "text": "毕业？我还没想好毕业照穿什么呢。",
+   "id": "future-08"
+  },
+  {
+   "cat": "future",
+   "style": "crazy",
+   "hot": 2,
+   "text": "毕业即失业！投了一百份简历！九十九份已读不回！还有一份问我要不要贷款！",
+   "id": "future-09"
+  },
+  {
+   "cat": "future",
+   "style": "crazy",
+   "hot": 2,
+   "text": "考研？我已经二战了！再战我就成战神了！",
+   "id": "future-10"
+  },
+  {
+   "cat": "weight",
+   "style": "eq",
+   "hot": 1,
+   "text": "过年吃得好，年后我减一减。",
+   "id": "weight-01"
+  },
+  {
+   "cat": "weight",
+   "style": "eq",
+   "hot": 1,
+   "text": "最近状态挺好的，健康最重要。",
+   "id": "weight-02"
+  },
+  {
+   "cat": "weight",
+   "style": "funny",
+   "hot": 1,
+   "text": "这是福气，过年攒的，年后还给生活。",
+   "id": "weight-03"
+  },
+  {
+   "cat": "weight",
+   "style": "funny",
+   "hot": 1,
+   "text": "没胖，是衣服厚，羽绒服自带三斤。",
+   "id": "weight-04"
+  },
+  {
+   "cat": "weight",
+   "style": "savage",
+   "hot": 2,
+   "text": "您说得对，所以这块红烧肉还是留给您吧。",
+   "id": "weight-05"
+  },
+  {
+   "cat": "weight",
+   "style": "savage",
+   "hot": 2,
+   "text": "您眼神真好。那您最近是不是也瘦了点？哦，好像没有。",
+   "id": "weight-06"
+  },
+  {
+   "cat": "weight",
+   "style": "savage",
+   "hot": 3,
+   "text": "胖是胖了点，至少头发还在，您说是吧。",
+   "id": "weight-07"
+  },
+  {
+   "cat": "weight",
+   "style": "dumb",
+   "hot": 1,
+   "text": "胖了吗？那肯定是您家饭太好吃了！再来一碗！",
+   "id": "weight-08"
+  },
+  {
+   "cat": "weight",
+   "style": "crazy",
+   "hot": 2,
+   "text": "我是胖了！压力大我就吃！吃完压力更大！这是个死循环！",
+   "id": "weight-09"
+  },
+  {
+   "cat": "weight",
+   "style": "crazy",
+   "hot": 2,
+   "text": "我不是胖！我是被生活充了气！",
+   "id": "weight-10"
+  },
+  {
+   "cat": "age",
+   "style": "eq",
+   "hot": 1,
+   "text": "年龄只是数字，我会对自己的人生负责的。",
+   "id": "age-01"
+  },
+  {
+   "cat": "age",
+   "style": "eq",
+   "hot": 1,
+   "text": "确实不小了，所以更要想清楚再做决定。",
+   "id": "age-02"
+  },
+  {
+   "cat": "age",
+   "style": "funny",
+   "hot": 1,
+   "text": "我心理年龄还在上幼儿园，不急不急。",
+   "id": "age-03"
+  },
+  {
+   "cat": "age",
+   "style": "funny",
+   "hot": 1,
+   "text": "我永远十八岁，多出来的那几年是闰年攒的。",
+   "id": "age-04"
+  },
+  {
+   "cat": "age",
+   "style": "savage",
+   "hot": 2,
+   "text": "急有用的话，我现在就急给您看。",
+   "id": "age-05"
+  },
+  {
+   "cat": "age",
+   "style": "savage",
+   "hot": 2,
+   "text": "您在我这个年纪的时候，人生规划都实现了吗？",
+   "id": "age-06"
+  },
+  {
+   "cat": "age",
+   "style": "savage",
+   "hot": 3,
+   "text": "我还年轻，倒是您该多注意身体，少替别人操心。",
+   "id": "age-07"
+  },
+  {
+   "cat": "age",
+   "style": "dumb",
+   "hot": 1,
+   "text": "多大？今年十八呀，年年十八。",
+   "id": "age-08"
+  },
+  {
+   "cat": "age",
+   "style": "crazy",
+   "hot": 2,
+   "text": "对！我老了！我每天都能感觉到发际线在逃跑！它比我还着急！",
+   "id": "age-09"
+  },
+  {
+   "cat": "age",
+   "style": "crazy",
+   "hot": 2,
+   "text": "我不急！急也没用！急了我就去楼下放鞭炮！",
+   "id": "age-10"
+  },
+  {
+   "cat": "compare",
+   "style": "eq",
+   "hot": 1,
+   "text": "人家确实优秀，我也会向他学习。",
+   "id": "compare-01"
+  },
+  {
+   "cat": "compare",
+   "style": "eq",
+   "hot": 1,
+   "text": "每个人节奏不一样，我在按自己的步子走。",
+   "id": "compare-02"
+  },
+  {
+   "cat": "compare",
+   "style": "funny",
+   "hot": 1,
+   "text": "社会也需要对照组，我就是别人家孩子的对照组。",
+   "id": "compare-03"
+  },
+  {
+   "cat": "compare",
+   "style": "funny",
+   "hot": 2,
+   "text": "别人家孩子那么好，要不您认他当干儿子？",
+   "id": "compare-04"
+  },
+  {
+   "cat": "compare",
+   "style": "savage",
+   "hot": 2,
+   "text": "比来比去多累，要不我也拿您跟别人家长辈比一比？",
+   "id": "compare-05"
+  },
+  {
+   "cat": "compare",
+   "style": "savage",
+   "hot": 2,
+   "text": "您知道人家孩子背后是怎么吐槽他亲戚的吗？",
+   "id": "compare-06"
+  },
+  {
+   "cat": "compare",
+   "style": "savage",
+   "hot": 3,
+   "text": "人家孩子优秀，那是人家长辈不唠叨，您品，您细品。",
+   "id": "compare-07"
+  },
+  {
+   "cat": "compare",
+   "style": "dumb",
+   "hot": 1,
+   "text": "谁家孩子？长得好看吗？有对象没？",
+   "id": "compare-08"
+  },
+  {
+   "cat": "compare",
+   "style": "crazy",
+   "hot": 2,
+   "text": "我不是别人家的孩子！我是我自己家的孩子！我妈都没嫌弃我！",
+   "id": "compare-09"
+  },
+  {
+   "cat": "compare",
+   "style": "crazy",
+   "hot": 2,
+   "text": "又是他！他到底是谁！为什么从小到大我都活在他的阴影里！",
+   "id": "compare-10"
+  },
+  {
+   "cat": "bonus",
+   "style": "eq",
+   "hot": 1,
+   "text": "公司今年效益一般，能发就挺知足了。",
+   "id": "bonus-01"
+  },
+  {
+   "cat": "bonus",
+   "style": "eq",
+   "hot": 1,
+   "text": "发了点，正好给家里买了年货。",
+   "id": "bonus-02"
+  },
+  {
+   "cat": "bonus",
+   "style": "funny",
+   "hot": 1,
+   "text": "发了，一张大饼，老板说明年兑现。",
+   "id": "bonus-03"
+  },
+  {
+   "cat": "bonus",
+   "style": "funny",
+   "hot": 1,
+   "text": "发了一副春联加一箱苹果，苹果还挺甜。",
+   "id": "bonus-04"
+  },
+  {
+   "cat": "bonus",
+   "style": "savage",
+   "hot": 2,
+   "text": "这问题跟问您银行卡密码差不多，您先说？",
+   "id": "bonus-05"
+  },
+  {
+   "cat": "bonus",
+   "style": "savage",
+   "hot": 2,
+   "text": "够包红包的，就看今年要给几个侄子侄女了。",
+   "id": "bonus-06"
+  },
+  {
+   "cat": "bonus",
+   "style": "savage",
+   "hot": 3,
+   "text": "您退休金年年涨，我们年终奖可没这么稳。",
+   "id": "bonus-07"
+  },
+  {
+   "cat": "bonus",
+   "style": "dumb",
+   "hot": 1,
+   "text": "年终奖？年夜饭还有抽奖吗？我怎么不知道？",
+   "id": "bonus-08"
+  },
+  {
+   "cat": "bonus",
+   "style": "crazy",
+   "hot": 2,
+   "text": "年终奖！我年终只有终！没有奖！",
+   "id": "bonus-09"
+  },
+  {
+   "cat": "bonus",
+   "style": "crazy",
+   "hot": 2,
+   "text": "老板说今年大家一起扛过寒冬！我扛了！他换了辆新车！",
+   "id": "bonus-10"
+  },
+  {
+   "cat": "hometown",
+   "style": "eq",
+   "hot": 1,
+   "text": "老家挺好，等我在外面多学点本事，以后也能回来出份力。",
+   "id": "hometown-01"
+  },
+  {
+   "cat": "hometown",
+   "style": "eq",
+   "hot": 1,
+   "text": "这事我会认真考虑，现在还想在外面多闯闯。",
+   "id": "hometown-02"
+  },
+  {
+   "cat": "hometown",
+   "style": "funny",
+   "hot": 1,
+   "text": "回来可以，您先给我介绍个月薪两万的工作。",
+   "id": "hometown-03"
+  },
+  {
+   "cat": "hometown",
+   "style": "funny",
+   "hot": 1,
+   "text": "大城市房价是高，但外卖多啊，咱家这儿外卖都送不到门口。",
+   "id": "hometown-04"
+  },
+  {
+   "cat": "hometown",
+   "style": "savage",
+   "hot": 2,
+   "text": "您家孩子不也在外面吗？他回来我就回来。",
+   "id": "hometown-05"
+  },
+  {
+   "cat": "hometown",
+   "style": "savage",
+   "hot": 2,
+   "text": "回来干啥？天天被催婚吗？",
+   "id": "hometown-06"
+  },
+  {
+   "cat": "hometown",
+   "style": "savage",
+   "hot": 3,
+   "text": "老家好是好，但我出去就是为了离各位亲戚远一点。",
+   "id": "hometown-07"
+  },
+  {
+   "cat": "hometown",
+   "style": "dumb",
+   "hot": 1,
+   "text": "回老家？我这不是回来了吗？",
+   "id": "hometown-08"
+  },
+  {
+   "cat": "hometown",
+   "style": "crazy",
+   "hot": 2,
+   "text": "我回不去了！我已经被城市的地铁驯化了！没有早高峰我睡不着！",
+   "id": "hometown-09"
+  },
+  {
+   "cat": "hometown",
+   "style": "crazy",
+   "hot": 2,
+   "text": "回来我就成了村口的反面教材！“你看那谁，大城市混不下去回来了”！我不要！",
+   "id": "hometown-10"
+  },
+  {
+   "cat": "blinddate",
+   "style": "eq",
+   "hot": 1,
+   "text": "谢谢您惦记，最近工作比较忙，等有空再说。",
+   "id": "blinddate-01"
+  },
+  {
+   "cat": "blinddate",
+   "style": "eq",
+   "hot": 1,
+   "text": "我比较相信缘分，想自己慢慢遇见。",
+   "id": "blinddate-02"
+  },
+  {
+   "cat": "blinddate",
+   "style": "funny",
+   "hot": 1,
+   "text": "可以啊，对方能接受我周末只会躺着，那就见。",
+   "id": "blinddate-03"
+  },
+  {
+   "cat": "blinddate",
+   "style": "funny",
+   "hot": 1,
+   "text": "见可以，饭钱您报销吗？",
+   "id": "blinddate-04"
+  },
+  {
+   "cat": "blinddate",
+   "style": "savage",
+   "hot": 2,
+   "text": "上次您介绍那位，到现在还在我朋友圈点赞，您管管？",
+   "id": "blinddate-05"
+  },
+  {
+   "cat": "blinddate",
+   "style": "savage",
+   "hot": 2,
+   "text": "条件这么好，您家孩子怎么不自己留着？",
+   "id": "blinddate-06"
+  },
+  {
+   "cat": "blinddate",
+   "style": "savage",
+   "hot": 3,
+   "text": "好的您肯定先留给自家了，轮到我这儿的……就算了吧。",
+   "id": "blinddate-07"
+  },
+  {
+   "cat": "blinddate",
+   "style": "dumb",
+   "hot": 1,
+   "text": "相亲？是“相亲相爱一家人”那个群吗？我在里面啊。",
+   "id": "blinddate-08"
+  },
+  {
+   "cat": "blinddate",
+   "style": "crazy",
+   "hot": 2,
+   "text": "我已经相了二十个了！我比婚介所还熟业务！我都能给别人介绍了！",
+   "id": "blinddate-09"
+  },
+  {
+   "cat": "blinddate",
+   "style": "crazy",
+   "hot": 2,
+   "text": "我的社交电量已经红了！再相一个我就自动关机！",
+   "id": "blinddate-10"
+  },
+  {
+   "cat": "job",
+   "style": "eq",
+   "hot": 1,
+   "text": "工作还算顺利，一直在学东西，挺充实的。",
+   "id": "job-01"
+  },
+  {
+   "cat": "job",
+   "style": "eq",
+   "hot": 1,
+   "text": "说起来有点复杂，总之做的事情我挺喜欢的。",
+   "id": "job-02"
+  },
+  {
+   "cat": "job",
+   "style": "funny",
+   "hot": 1,
+   "text": "在大厂上班——就是厂里那个大厂。",
+   "id": "job-03"
+  },
+  {
+   "cat": "job",
+   "style": "funny",
+   "hot": 1,
+   "text": "我的工作就是在电脑前假装很忙，然后真的很忙。",
+   "id": "job-04"
+  },
+  {
+   "cat": "job",
+   "style": "savage",
+   "hot": 2,
+   "text": "工作不累，过年被问才累。",
+   "id": "job-05"
+  },
+  {
+   "cat": "job",
+   "style": "savage",
+   "hot": 2,
+   "text": "累，但累得有钱拿，总比闲着到处问人强。",
+   "id": "job-06"
+  },
+  {
+   "cat": "job",
+   "style": "savage",
+   "hot": 3,
+   "text": "说了您也不懂，就跟您跳的广场舞我也不懂一样。",
+   "id": "job-07"
+  },
+  {
+   "cat": "job",
+   "style": "dumb",
+   "hot": 1,
+   "text": "就在一家公司，坐着，打字，就这样。",
+   "id": "job-08"
+  },
+  {
+   "cat": "job",
+   "style": "crazy",
+   "hot": 2,
+   "text": "我干的是牛马的活！早上七点出门！晚上十一点回家！工位比我的床还熟悉我！",
+   "id": "job-09"
+  },
+  {
+   "cat": "job",
+   "style": "crazy",
+   "hot": 2,
+   "text": "我上辈子是不是欠了老板钱！这辈子专门来还债的！",
+   "id": "job-10"
+  },
+  {
+   "cat": "savings",
+   "style": "eq",
+   "hot": 1,
+   "text": "在慢慢攒，也有理财计划，您放心。",
+   "id": "savings-01"
+  },
+  {
+   "cat": "savings",
+   "style": "eq",
+   "hot": 1,
+   "text": "够应急的，不会让家里操心。",
+   "id": "savings-02"
+  },
+  {
+   "cat": "savings",
+   "style": "funny",
+   "hot": 1,
+   "text": "余额宝里有38块6，每天收益一分钱。",
+   "id": "savings-03"
+  },
+  {
+   "cat": "savings",
+   "style": "funny",
+   "hot": 1,
+   "text": "都存在花呗里了，随时可以取。",
+   "id": "savings-04"
+  },
+  {
+   "cat": "savings",
+   "style": "savage",
+   "hot": 2,
+   "text": "您先说您存了多少，我好有个参照。",
+   "id": "savings-05"
+  },
+  {
+   "cat": "savings",
+   "style": "savage",
+   "hot": 2,
+   "text": "存是存了，都随给你们家办酒席了。",
+   "id": "savings-06"
+  },
+  {
+   "cat": "savings",
+   "style": "savage",
+   "hot": 3,
+   "text": "您要是想借钱可以直说，不用绕这么大弯子。",
+   "id": "savings-07"
+  },
+  {
+   "cat": "savings",
+   "style": "dumb",
+   "hot": 1,
+   "text": "存款？我存了好多照片，手机内存都满了。",
+   "id": "savings-08"
+  },
+  {
+   "cat": "savings",
+   "style": "crazy",
+   "hot": 2,
+   "text": "我的存款是负数！我是给银行打工的！我的钱包比我的脸还干净！",
+   "id": "savings-09"
+  },
+  {
+   "cat": "savings",
+   "style": "crazy",
+   "hot": 2,
+   "text": "我每个月都想存钱！可购物车在召唤我！它说“买我”“买我”！",
+   "id": "savings-10"
+  },
+  {
+   "cat": "phone",
+   "style": "eq",
+   "hot": 1,
+   "text": "在回工作消息，处理完就陪您聊。",
+   "id": "phone-01"
+  },
+  {
+   "cat": "phone",
+   "style": "eq",
+   "hot": 1,
+   "text": "在给朋友回拜年消息，回完就放下。",
+   "id": "phone-02"
+  },
+  {
+   "cat": "phone",
+   "style": "funny",
+   "hot": 1,
+   "text": "我在学习，手机里全是知识。",
+   "id": "phone-03"
+  },
+  {
+   "cat": "phone",
+   "style": "funny",
+   "hot": 1,
+   "text": "我在抢红包，给咱家创收呢。",
+   "id": "phone-04"
+  },
+  {
+   "cat": "phone",
+   "style": "savage",
+   "hot": 2,
+   "text": "您刚才刷短视频笑得比我还大声呢。",
+   "id": "phone-05"
+  },
+  {
+   "cat": "phone",
+   "style": "savage",
+   "hot": 2,
+   "text": "您在家族群里转的养生文章，不也是用手机转的吗？",
+   "id": "phone-06"
+  },
+  {
+   "cat": "phone",
+   "style": "savage",
+   "hot": 3,
+   "text": "不玩手机，您就该问我工资了，我还是玩手机吧。",
+   "id": "phone-07"
+  },
+  {
+   "cat": "phone",
+   "style": "dumb",
+   "hot": 1,
+   "text": "啊？什么？刚才没听见，在看手机。",
+   "id": "phone-08"
+  },
+  {
+   "cat": "phone",
+   "style": "crazy",
+   "hot": 2,
+   "text": "我不玩手机我干嘛！陪您聊天您又问我工资！我在逃避！我在自救！",
+   "id": "phone-09"
+  },
+  {
+   "cat": "phone",
+   "style": "crazy",
+   "hot": 2,
+   "text": "手机是我的命！没有它我连今天几号都不知道！",
+   "id": "phone-10"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+<view class="container home">
+  <view class="hero">
+    <view class="couplet serif">
+      <text wx:for="{{left}}" wx:key="index">{{item}}</text>
+    </view>
+    <view class="hero-center">
+      <view class="doufang"><text class="fu serif">稳</text></view>
+      <view class="title serif">春节生存指南</view>
+      <view class="sub">亲戚问到的，这里都有回法</view>
+    </view>
+    <view class="couplet serif">
+      <text wx:for="{{right}}" wx:key="index">{{item}}</text>
+    </view>
+  </view>
+
+  <navigator class="entry entry-main" url="/pages/defense/defense" hover-class="btn-hover">
+    <view class="entry-icon">🛡</view>
+    <view class="entry-body">
+      <view class="entry-title serif">亲戚问题防御</view>
+      <view class="entry-desc">工资、对象、买房……18 类问题，180 句回法</view>
+    </view>
+  </navigator>
+
+  <navigator class="entry" url="/pages/relation/relation" hover-class="btn-hover">
+    <view class="entry-icon">👪</view>
+    <view class="entry-body">
+      <view class="entry-title serif">亲戚称呼计算器</view>
+      <view class="entry-desc">爸爸的哥哥的老婆叫什么？点几下就知道</view>
+    </view>
+  </navigator>
+
+  <navigator class="entry" url="/pages/quiz/quiz" hover-class="btn-hover">
+    <view class="entry-icon">🎯</view>
+    <view class="entry-body">
+      <view class="entry-title serif">防御等级测试</view>
+      <view class="entry-desc" wx:if="{{best}}">上次称号：{{best.title}}，再来一局？</view>
+      <view class="entry-desc" wx:else>亲戚连问 10 题，测测你是哪路高手</view>
+    </view>
+  </navigator>
+
+  <view class="foot">回答均为原创整理，图一乐，别真跟长辈吵起来</view>
+</view>

@@ -1,0 +1,20 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/defense/defense",
+    "pages/answer/answer",
+    "pages/relation/relation",
+    "pages/quiz/quiz",
+    "pages/card/card"
+  ],
+  "window": {
+    "navigationBarBackgroundColor": "#9E1B1B",
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "春节生存指南",
+    "backgroundColor": "#9E1B1B",
+    "backgroundTextStyle": "light"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json",
+  "lazyCodeLoading": "requiredComponents"
+}
